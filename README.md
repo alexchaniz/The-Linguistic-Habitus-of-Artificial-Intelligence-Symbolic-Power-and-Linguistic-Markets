@@ -17,7 +17,7 @@ The search was conducted in Scopus and Web of Science on 25 May 2026.
 
 (((‘Generative’ OR ‘Gen’) AND (AI OR ‘Artificial Intelligence’)) OR ‘LLM’ OR ChatGPT OR Gemini OR Claude OR LLAMA OR ‘Large Language Model’ OR NLP OR ‘conversational AI’) AND (‘Discourse*’ OR ‘narrative*’ OR ‘Representation*’ OR ‘Imaginari*’ OR Position) AND social AND (‘Power’ OR ‘Habitus’ OR ‘symbolic violence’ OR Structure)
 
-After duplicate records had been removed, 378 records remained. An initial screening of titles, followed by a second screening of abstracts and full texts, identified 28 relevant studies, of which 24 could be accessed and included in the analysis.
+After duplicate records had been removed, 371 records remained. An initial screening of titles, followed by a second screening of abstracts and full texts, identified 28 relevant studies, of which 24 could be accessed and included in the analysis.
 
 ## 2. Effects of GenAI on linguistic markets
 
@@ -29,7 +29,7 @@ The search was conducted in Scopus and Web of Science on 25 May 2026.
 
 ‘soci*’ AND (influence OR change OR ‘symbolic violence’ OR unification OR dominance OR displacement OR normalisation OR reconfiguration OR differentiation OR fragmentation OR ‘homogenization’ OR ‘diversity’) AND (‘communication’ OR conversation OR ‘chat’ OR ‘interact’ OR help OR engagement OR culture OR ‘linguist*’ OR ‘languag*’) AND (((‘Generative’ OR ‘Gen’) AND (AI OR ‘Artificial Intelligence’)) OR ‘LLM’ OR ChatGPT OR Gemini OR Claude OR LLAMA OR ‘Large Language Model’ OR NLP OR ‘conversational AI’) AND (‘Power’ OR ‘Habitus’ OR ‘symbolic violence’ OR ‘structure’ OR ‘domina*’)
 
-Of the 561 records retrieved, 22 studies were selected, of which 20 could be accessed and included in the analysis.
+Of the 567 records retrieved, 22 studies were selected, of which 20 could be accessed and included in the analysis.
 
 ## 3. Selection process and limitations
 
