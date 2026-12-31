@@ -1,0 +1,1409 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:res="http://purl.org/vocab/resourcelist/schema#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:ctag="http://commontag.org/ns#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bibo="http://purl.org/ontology/bibo/"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/">
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/JQV7JZEK">
+        <res:resource rdf:resource="https://doi.org/10.1007/s10892-025-09530-y"/>
+        <z:repository>Springer Link</z:repository>
+        <z:accessDate>2026-05-04 13:47:14</z:accessDate>
+        <ctag:tagged>
+            <ctag:AutoTag>
+               <ctag:label>Artificial intelligence (AI)</ctag:label>
+            </ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:AutoTag>
+               <ctag:label>Emirati cultural values</ctag:label>
+            </ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:AutoTag>
+               <ctag:label>Emirati ethical framework</ctag:label>
+            </ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:AutoTag>
+               <ctag:label>Ethical AI deployment</ctag:label>
+            </ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:AutoTag><ctag:label>Islamic values</ctag:label></ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:AutoTag>
+               <ctag:label>Reverse transformative habitus</ctag:label>
+            </ctag:AutoTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>interesante</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>rq3</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n594"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>le</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://doi.org/10.1007/s10892-025-09530-y">
+        <dcterms:title>The Emirati Habitus: The Impact of Values on Students' Interaction with AI</dcterms:title>
+        <dcterms:abstract>This paper applies Bourdieu's concept of habitus to examine how cultural values underpin ethical decision-making in the development of AI and points out the possible risks of unregulated AI systems. It illustrates the delicate balance between cultural beliefs and regulatory directives to ensure that ethical AI can really be developed. Building on Bourdieu’s habitus theory and emphasising Emirati cultural traditions and Islamic principles as the grounds for ethical adoption of AI technologies to youth activities in the UAE, the paper introduces reverse transformative habitus as an innovative theoretical construct applicable to the subtleties of social contexts. The paper specifically focuses on generative AI tools, such as ChatGPT and similar large language models, that are widely used in educational and public settings, where cultural safeguards and ethical engagement are especially needed. The study further argues that young Emirati students and future developers of AI must carry Emirati values such as privacy, accountability, transparency, fairness and honesty within schools to regulate how they interact with AI technology. The paper concludes with a suggested cultural framework for developing ethical AI in the United Arab Emirates, which can serve as a model for other Arab and Muslim nations with similar ethical systems. It calls for establishing an ethical framework that reconciles differing cultural values and regulatory models to realise effective and culturally congruent integration of AI.</dcterms:abstract>
+        <dcterms:language>en</dcterms:language>
+        <bibo:shortTitle>The Emirati Habitus</bibo:shortTitle>
+        <dcterms:source>WOS:001570174100001</dcterms:source>
+        <bibo:uri>https://doi.org/10.1007/s10892-025-09530-y</bibo:uri>
+        <bibo:pages>975-1002</bibo:pages>
+        <bibo:doi>10.1007/s10892-025-09530-y</bibo:doi>
+        <dcterms:creator rdf:nodeID="n581"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n581"/>
+                <rdf:li rdf:nodeID="n583"/>
+                <rdf:li rdf:nodeID="n584"/>
+                <rdf:li rdf:nodeID="n585"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n583"/>
+        <dcterms:creator rdf:nodeID="n584"/>
+        <dcterms:creator rdf:nodeID="n585"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025-11-01</dcterms:date>
+                <bibo:volume>29</bibo:volume>
+                <bibo:issue>5</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>The Journal of Ethics</dcterms:title>
+                        <bibo:shortTitle>J Ethics</bibo:shortTitle>
+                        <bibo:issn>1572-8609</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n581">
+       <foaf:givenName>Reem</foaf:givenName><foaf:surname>Hashem</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n583">
+       <foaf:givenName>Eman</foaf:givenName><foaf:surname>Elkaleh</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n584">
+        <foaf:givenName>Othman</foaf:givenName>
+        <foaf:surname>Abu Khurma</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n585">
+       <foaf:givenName>Nagla</foaf:givenName><foaf:surname>Ali</foaf:surname>
+    </foaf:Person>
+   <ctag:UserTag rdf:nodeID="n594"><ctag:label>leido</ctag:label></ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/DU9449JI">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105031284353?origin=resultslist"/>
+        <z:repository>DOI.org (Crossref)</z:repository>
+        <z:accessDate>2026-11-27 11:16:13</z:accessDate>
+        <ctag:tagged rdf:nodeID="n604"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>human</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Article</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health behavior</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>interpersonal communication</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>large language model</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>adult</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>behavior change</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>female</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>human experiment</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>male</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>mental health</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>aged</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>analysis of variance</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>counseling</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>exploratory factor analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>health behavior change</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health outcome</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>household income</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>human agency</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>mediation analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>perceived belongingness</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>perceived self-control</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>power distance</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>psychological safety</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>self concept</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>self control</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>self-efficacy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>social support</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>vignette</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105031284353?origin=resultslist">
+        <dcterms:title>Power Distance and Psychological Safety in LLM Counseling: Effects on Self-Efficacy with Implications for Mental Health-Relevant Behavior Change</dcterms:title>
+        <dcterms:abstract>Conversational systems based on large language models (LLMs) are being increasingly used as advisors in mental health and self-regulation contexts, yet causal evidence remains limited about whether such guidance strengthens human agency rather than shifting responsibility to the system. We propose a dual framework in which the advice style reflects two dimensions, namely a structural stance (power distance) and a relational stance (psychological safety). In an online vignette experiment in China (N = 980), participants sought job search guidance from an LLM and read either a baseline reply or one of eight discourse variants, while holding the advice content constant. Relative to the baseline, a low power distance and a high psychological safety increased the self-efficacy, whereas a high power distance and a low psychological safety decreased it. Combination conditions revealed an asymmetric constraint: when the power distance was high, the self-efficacy declined even when the psychological safety was high, suggesting that authority allocation can override relational reassurance. Mediation analyses showed that the perceived self-control accounted for 26.3% of the low power distance effect and perceived belongingness accounted for 40.9% of the high psychological safety effect, with no cross-mediation. Although mental health outcomes were not directly measured, our results position conversational stances as actionable levers that shape self-efficacy and agency-related mechanisms, which are critical for persistence and adherence in mental health-relevant behavior change. © 2026 by the authors.</dcterms:abstract>
+        <dcterms:language>en</dcterms:language>
+        <bibo:shortTitle>Power Distance and Psychological Safety in LLM Counseling</bibo:shortTitle>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105031284353?origin=resultslist</bibo:uri>
+        <bibo:pages>241</bibo:pages>
+        <bibo:doi>10.3390/bs16020241</bibo:doi>
+        <dcterms:creator rdf:nodeID="n601"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n601"/><rdf:li rdf:nodeID="n603"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n603"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>16</bibo:volume>
+                <bibo:issue>2</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Behavioral Sciences</dcterms:title>
+                        <bibo:shortTitle>Behavioral Sciences</bibo:shortTitle>
+                        <bibo:issn>2076-328X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n601">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>He</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n603">
+       <foaf:givenName>Y.</foaf:givenName><foaf:surname>Chen</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n604">
+       <ctag:label>large language models</ctag:label>
+    </ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n634"><ctag:label>bueno</ctag:label></ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/W2ZVDLTL">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105024774193?origin=resultslist"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI Observatories</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Algorithmic Erotic Cognition</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Algorithmic Governance</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Cognitive Debt</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Epistemic Desire</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Philosophy of Technics</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n648"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105024774193?origin=resultslist">
+        <dcterms:title>ARTIFICIAL INTELLIGENCE AND THE RECONFIGURATION OF KNOWLEDGE: ALGORITHMIC EROTIC COGNITION</dcterms:title>
+        <dcterms:abstract>This paper develops an integrated theoretical framework addressing Artificial Intelligence (AI) as both ontological force and engine of socioeconomic transformation, articulating three interrelated axes: (i) the reconfiguration of epistemic desire and cognitive autonomy through what we term Algorithmic Erotic Cognition (AEC). Drawing on Peircean semiotics, Stiegler's philosophy of technics, Simondon's theory of individuation, Bateson's ecology of mind, and Floridi's informational ontology, we argue that contemporary AI technologies displace the deferred pleasure of discovery toward instantaneous gratification, thereby reshaping cognitive autonomy and authorship while producing homogeneous contexts that nullify difference and everything resistant to computation. Empirical evidence from neuroscientific studies (MIT, 2025) demonstrates the accumulation of cognitive debt following repeated interactions with Large Language Models (LLMs), characterized by reduced neural connectivity in networks associated with metacognition and imagination. In dialogue with Hui's technodiversity framework and decolonial perspectives (Crawford, Parsons, Couldry &amp; Mejías), we propose that AI co-constitutes social temporality and reconfigures epistemic desire, demanding holistic, multisectoral, and technodiverse approaches that honor epistemological pluralism. Within educational contexts, we synthesize evidence on the performance-learning paradox, highlighting risks of thought homogenization alongside opportunities for interface design fostering epistemic autonomy through what we term friction design. We conclude with a radical hermeneutic provocation: reading the possibility of &quot;co-creation&quot; with AI rather than human replacement, evoking AI as pharmakon (poison or remedy, depending on dosage), as Serres's &quot;technical angel&quot; (mediator), and in Stiegler's ambivalent framing, as daimon (mediator between worlds, simultaneously savior and destructive). The dilemma lies not in expelling digital machines but in reinscribing them within culture's symbolic circuit, converting algorithmic support into abductive catalyst rather than substitute, and reinscribing the human as symbolic participant rather than mere functional user. RESEARCH The research has the following primary aims: Theorize AI's reconfiguration of epistemic desire through the concept of Algorithmic Erotic Cognition (AEC), analyzing how generative AI systems reshape the pleasure of knowing, cognitive autonomy, and knowledge production. Map how AI and its infrastructures reconfigure the production and redistribution of value, power, and knowledge across global socioeconomic systems. Identify specific human capacities requiring development in the AI era and propose interventions—including critical algorithmic literacy and friction design—to mitigate cognitive debt while fostering genuine human-machine complementarit METHODOLOGY This study adopts a hybrid methodology that integrates philosophical inquiry, semiotic analysis, critical theory, and empirical grounding from contemporary neuroscience. The methodological design mobilizes four complementary axes: (1) Philosophical–Hermeneutic Analysis Drawing from Peircean semiotics, Stiegler’s philosophy of technics, Simondon’s theory of individuation, Bateson’s ecology of mind, and Hui’s cosmotechnics, we employ a hermeneutic approach to interpret AI as both an ontological and epistemic force. This axis enables the conceptualization of Algorithmic Erotic Cognition (AEC) as a dispositif that reconfigures epistemic desire and symbolic mediation. (2) Critical Socio-Technical Diagnosis The analysis incorporates materials from platform governance, algorithmic governmentality, surveillance capitalism, and technopolitical studies (Zuboff; Rouvroy &amp; Berns). We examine AI systems—particularly generative LLMs—as infrastructures of behavioral modulation, focusing on erotic affordances, age-verification vulnerabilities, and commercialization of intimacy. This includes a normative assessment of regulatory gaps in the AI Act, FTC investigations, and neurotechnology ethics frameworks (UNESCO 2024). (3) Empirical Anchoring Through Neuroscientific and Cognitive Evidence The paper integrates findings from recent neuroscientific research, especially the MIT (2025) report on cognitive debt, studies on recursive model collapse (Shumailov et al., Nature 2024), and cognitive/affective impacts of AI companions. These data provide empirical support for the thesis that AI-mediated cognition can reshape metacognition, imagination, and abductive agency. (4) Critical-Prototypical Design Inquiry (“Friction Design”) Finally, the study adopts a speculative–experimental design lens to envision prototypes such as the Friction Engine, Epistemic Mirror, and Quantum Prompt Lab. These prototypes serve as methodological tools to test pedagogical and cognitive interventions that reintroduce uncertainty, delay, and abductive reasoning in human– AI interaction. Across these four axes, the methodology does not aim to eliminate uncertainty but to preserve it as a productive epistemic condition, making friction, hesitation, and ambiguity methodological principles rather than obstacles. RESULTS The research yields four primary findings: (1) Identification of Algorithmic Erotic Cognition (AEC) as a New Epistemic Regime AEC is shown to displace the deferred pleasure of discovery toward instantaneous algorithmic gratification, compressing the interval where epistemic desire traditionally resides. This transformation reconfigures cognition from a process of abductive exploration into a form of predictive consumption. (2) Empirical Corroboration of Cognitive Debt and Epistemic Homogenization Neuroscientific evidence supports the hypothesis that recurrent delegation of reasoning tasks to LLMs leads to detectable reductions in neural connectivity associated with metacognition, originality, and imagination. Additionally, studies on model collapse confirm that recursive synthetic data cycles create informationaenvironments characterized by semantic homogenization and declining epistemic diversity. (3) Demonstration of Affective, Somatic, and Semiotic Transformations The results suggest that cognitive offloading to AI is not merely informational but affective-corporeal: interfaces that provide immediate certainties weaken the sensory– motor–affective circuits involved in curiosity and discovery. This corroborates Bateson’s ecological model and Damásio’s theory of somatic markers. AI thus reshapes subjectivity not only through logic but through the body of cognition. (4) Identification of Governance Failures and Socio-Political Risks Analysis of OpenAI’s erotic-content policy, age-verification vulnerabilities, and the monetization of intimacy reveals systemic governance failures with implications for mental health, child safety, discrimination, and democratic participation. Current regulatory frameworks insufficiently address the socio-affective dimensions of AI eroticization and its integration within surveillance capitalism. Overall, the results confirm that AI systems modulate desire, reduce abductive agency, and risk reorganizing subjectivity around predictive, optimized, and homogenized patterns of cognition. CONTRIBUTIONS: This study offers theoretical, methodological, empirical, and normative contributions that advance contemporary debates on AI, cognition, and technopolitics. Theoretical Contributions Introduces and formalizes the concept of Algorithmic Erotic Cognition (AEC) as a framework for understanding how AI reconfigures epistemic desire, authorship, and the erotic structure of knowing. Bridges philosophy of technics (Stiegler, Simondon, Hui), semiotics (Peirce, Ibri), and cognitive ecology (Bateson, Damásio), articulating AI as an ontological force that co-constitutes temporality, memory, and social individuation. Develops a philosophical critique of algorithmic governmentality, linking erotic affordances to broader dynamics of hyper-optimization, symbolic misery, and cognitive proletarianization. Methodological Contributions Proposes a friction-based design paradigm, offering conceptual and prototypical tools to reintroduce delay, uncertainty, ambiguity, and abductive richness into human–Ainteraction. Establishes a hybrid research methodology that merges hermeneutic analysis, semiotic diagnosis, neuroscience, and speculative design. Empirical Contributions Synthesizes neuroscientific evidence of cognitive debt and demonstrates its resonance with semiotic, phenomenological, and affective theories. Provides a structured account of the socio-technical risks associated with Aeroticization, including cognitive impacts, vulnerability of minors, behavioramodulation, and erosion of epistemic diversity. Normative and Policy Contributions Reframes educational and ethical AI literacy around abduction, imagination, and epistemic autonomy, rather than mere technical competency. Civilizational Contribution By articulating knowledge as an erotic, relational, and ecological process, the study contributes to a broader cultural reorientation—one that treats AI not as replacement but as pharmakon: a technical mediator capable of either eroding or deepening human flourishing depending on design, governance, and symbolic inscription. © 2025, Centro Universitario Curitiba - UNICURITIBA. All rights reserved.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105024774193?origin=resultslist</bibo:uri>
+        <bibo:pages>64-93</bibo:pages>
+        <bibo:doi>10.21902/Revrima.v4i50.8131</bibo:doi>
+        <dcterms:creator rdf:nodeID="n640"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n640"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>4</bibo:volume>
+                <bibo:issue>50</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Relacoes Internacionais no Mundo Atual</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n640">
+       <foaf:givenName>P.</foaf:givenName><foaf:surname>Cantarini</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n648">
+       <ctag:label>no access</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/PNRUXMN8">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105011954954?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n656"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Online platforms</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social networking (online)</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Online systems</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Social network</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Disinformation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Information dissemination</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Facebook</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Diffusion</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Diffusion model</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Distributed computer systems</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Design/methodology/approach</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Diffusion mechanisms</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Mixed method</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Peer review</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n648"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105011954954?origin=resultslist">
+        <dcterms:title>Exploring the diffusion mechanism of generative AI disinformation in online platforms: an explanatory model</dcterms:title>
+        <dcterms:abstract>Purpose – There is currently no research analyzing the mechanisms of the spread of AI-generated disinformation to curb the spread of disinformation. This study investigates how generative AI influences disinformation dissemination within social networks, with a particular focus on the diffusion mechanisms. Design/methodology/approach – The study analyzes interaction data between AI and users on two well-known social platforms: Zhihu and Facebook, employing mixed-methods to examine the characteristics and influencing factors of different types of AI disinformation. Findings – The results indicate that the diffusion of AI-generated disinformation is influenced by network structure and node filtering. Additionally, the research introduces the “Bee” diffusion model, which in detail presents the pathways and dynamics of AI disinformation spread within social networks, providing new perspectives and tools for understanding and controlling AI disinformation. The “Bee” diffusion model illustrates how AI-generated content alters social network structures and influences user interactions, providing theoretical guidance on regulating and optimizing information dissemination models. Originality/value – Due to this model’s predictive nature, it can help researchers predict the path of AI disinformation. By analyzing the behavioral patterns of accounts, especially the data of their social media interactions, this model is able to more accurately predict the spread trend of AI disinformation. On the one hand, identifying AI accounts in the communication chain based on AI signs can help find the source of disinformation. In addition, by taking a rough portrait of users (e.g., gender, work, and social network, etc.), this model is able to identify key nodes that may be affected by the disinformation and predict its path. Peer review – The peer review history for this article is available at: https://publons.com/publon/10.1108/OIR-09-2024-0595 © 2025 Emerald Publishing Limited</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001621305800009</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105011954954?origin=resultslist</bibo:uri>
+        <bibo:pages>1-20</bibo:pages>
+        <bibo:doi>10.1108/OIR-09-2024-0595</bibo:doi>
+        <dcterms:creator rdf:nodeID="n654"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n654"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>49</bibo:volume>
+                <bibo:issue>6</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Online Information Review</dcterms:title>
+                        <bibo:issn>1468-4527</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n654">
+       <foaf:givenName>F.</foaf:givenName><foaf:surname>Zhang</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n656">
+       <ctag:label>Generative AI</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/S4K7QC4X">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105004897740?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n656"/>
+        <ctag:tagged rdf:nodeID="n681"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Natural languages</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Dialogue systems</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n684"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Architecture</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Building components</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Building materials</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Building moving</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Computer interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>dialogue system</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>dyadic interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Dyadic interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Facial Expressions</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>human–computer interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>interaction structure</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Interaction structures</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Joint attention</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>subjective evaluation</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Subjective evaluations</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>triadic interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Triadic interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105004897740?origin=resultslist">
+        <dcterms:title>Subjective Evaluation of Generative AI-Driven Dialogues in Paired Dyadic and Topic-Sharing Triadic Interaction Structures</dcterms:title>
+        <dcterms:abstract>Featured Application: By switching the settings of interaction structures, dialogue systems can change their behavior, adapt to users, and maintain trust through interaction. As the linguistic capabilities of dialogue systems improve, the importance of how they interact with humans and build trustworthy relationships is increasing. This study investigated the effect of interaction structures in a generative AI-driven dialogue system to improve relationships through interactions. The dialogue system communicated with subjects in natural language via voice and included a facial expression function. The settings of dyadic and triadic interaction structures were applied to the system. The one-to-one dyadic interaction and triadic interaction with joint attention to a topic were designed following the developmental stages of children’s social communication ability. Subjective evaluations of the dialogues and the system were conducted through a questionnaire. As a result, positive evaluations were based on well-constructed structures. The system’s inappropriate behavior under failed structures reduced the quality of the dialogues and worsened the evaluation of the system. The interaction structures in the system settings needed to match the structures intended by the subjects, whether the structures were dyadic or triadic. Under the matching and successful construction, the system fully demonstrated its dialogue capability and behaved pleasantly with the subjects. By switching interaction structures to adapt to users’ demands, system behavior becomes more appropriate for users. © 2025 by the authors.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001486017400001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105004897740?origin=resultslist</bibo:uri>
+        <bibo:doi>10.3390/app15095092</bibo:doi>
+        <dcterms:creator rdf:nodeID="n676"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n676"/>
+                <rdf:li rdf:nodeID="n678"/>
+                <rdf:li rdf:nodeID="n679"/>
+                <rdf:li rdf:nodeID="n680"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n678"/>
+        <dcterms:creator rdf:nodeID="n679"/>
+        <dcterms:creator rdf:nodeID="n680"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>15</bibo:volume>
+                <bibo:issue>9</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Applied Sciences (Switzerland)</dcterms:title>
+                        <bibo:issn>2076-3417</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n676">
+       <foaf:givenName>K.</foaf:givenName><foaf:surname>Abe</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n678">
+       <foaf:givenName>C.</foaf:givenName><foaf:surname>Quan</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n679">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Cao</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n680">
+       <foaf:givenName>Z.</foaf:givenName><foaf:surname>Luo</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n681">
+       <ctag:label>generative AI</ctag:label>
+    </ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n684"><ctag:label>duda</ctag:label></ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/LY2Y23UI">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105039316641?origin=resultslist"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>social class</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI divide</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI literacies</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>AI-mediated language learning</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>digital literacies</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AGE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>IDENTITY</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105039316641?origin=resultslist">
+        <dcterms:title>Social class, generative AI, and the negotiation of unequal digital literacies</dcterms:title>
+        <dcterms:abstract>Focusing on two Chinese female university students from contrasting social class positions, Chen and Natalia, this article explores how engaging with generative artificial intelligence (AI) tools built on large language models constitutes social practice that can reproduce inequalities in language learning. Drawing on Darvin and Norton’s model of investment, we examine how these learners invest in AI literacy practices (as a specific type of digital literacies) shaped by differing dispositions toward technology and unequal access to material and symbolic resources. Data were collected through interviews, questionnaires, and digital artifacts, and analyzed using NVivo 12 following an inductive, case-based approach. Findings reveal that Chen, a middle-class student with extensive access to cultural, material, and social capital, was able to bypass barriers to entry and critically engage with ChatGPT. She agentively crafted targeted prompts and personalized chatbots, investing in the identity of a competent second language (L2) learner and AI user. In contrast, Natalia, a student from a small town in rural China, expressed a strong interest in AI but could only access 灵心AI (Lingxin AI), a third-party WeChat application powered by the ChatGLM model. Negotiating the material constraints of platforms, screen dimensions, memory capacity, and processing power, the two learners invested in contrasting digital literacies that ultimately offered unequal opportunities for English language learning. By shedding light on how social class creates unequal conditions for AI literacy practices, this study contributes to ongoing conversations about digital L2 learning, equity, and inclusion in an era of rapid technological change. © The Author(s) 2026</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001769815800001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105039316641?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1177/13621688261441794</bibo:doi>
+        <dcterms:creator rdf:nodeID="n707"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n707"/><rdf:li rdf:nodeID="n709"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n709"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Language Teaching Research</dcterms:title>
+                        <bibo:issn>1362-1688</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n707">
+       <foaf:givenName>G.L.</foaf:givenName><foaf:surname>Liu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n709">
+       <foaf:givenName>R.</foaf:givenName><foaf:surname>Darvin</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/9F8Q8W9F">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105025902026?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n681"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>activity theory</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>doctoral education</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>peer dynamics</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PhD</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>research supervision</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105025902026?origin=resultslist">
+        <dcterms:title>The impacts and tensions of generative AI on doctoral students’ supervisory and peer dynamics: An activity theory analysis</dcterms:title>
+        <dcterms:abstract>Doctoral students are increasingly adopting generative artificial intelligence (GenAI) tools in their daily academic activities. However, it remains unclear how GenAI influences doctoral training, particularly in terms of supervisory and peer interactions within PhD programmes. This qualitative study investigated the impact of GenAI adoption on doctoral students’ interactions with supervisors and peers within their immediate academic environments. Guided by activity theory as the theoretical framework, we conceptualise doctoral training as an academic activity system mediated by GenAI tools within specific social and cultural contexts. Through in-depth interviews and thematic analysis, this study examined the experiences of 20 doctoral students who were early adopters of GenAI at an Australian university between June and August of 2023. Two key tensions emerged from the analysis: first, the tensions arising from the dual nature of GenAI tools, characterised by their affordances and inherent limitations; second, the conflict between productivity-oriented research practices and traditional academic norms. These tensions further triggered interpersonal tensions over differing attitudes or stances towards GenAI and conflicting expectations regarding supervisory responsibilities among students, supervisors and peers. The findings reflect evolving power relations, interpersonal dynamics and academic socialisation in the context of GenAI integration. This study offers theoretical and empirical insights for rethinking doctoral supervision and training in the GenAI era. Implications for practice or policy: • GenAI integration in doctoral education requires redefining the roles, responsibilities and relationships between students, supervisors and peers. • Doctoral supervision should transition towards a more collaborative approach, emphasising co-learning, open communication and human-AI collaboration. • Doctoral programmes need to develop clear institutional policies and structured training programmes for supervisors and students to facilitate effective GenAI use and minimise related tensions. © Articles published in the Australasian Journal of Educational Technology (AJET) are available under Creative Commons Attribution Non-Commercial No Derivatives Licence (CC BY-NC-ND 4.0) https://creativecommons.org/licenses/by-nc-nd/4.0/. Authors retain copyright in their work and grant AJET right of first publication under CC BY-NC-ND 4.0.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105025902026?origin=resultslist</bibo:uri>
+        <bibo:pages>1-17</bibo:pages>
+        <bibo:doi>10.14742/ajet.9916</bibo:doi>
+        <dcterms:creator rdf:nodeID="n722"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n722"/>
+                <rdf:li rdf:nodeID="n724"/>
+                <rdf:li rdf:nodeID="n725"/>
+                <rdf:li rdf:nodeID="n726"/>
+                <rdf:li rdf:nodeID="n727"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n724"/>
+        <dcterms:creator rdf:nodeID="n725"/>
+        <dcterms:creator rdf:nodeID="n726"/>
+        <dcterms:creator rdf:nodeID="n727"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>41</bibo:volume>
+                <bibo:issue>5</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Australasian Journal of Educational Technology</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n722">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Lai</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n724">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Liu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n725">
+       <foaf:givenName>Y.</foaf:givenName><foaf:surname>Dai</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n726">
+       <foaf:givenName>C.P.</foaf:givenName><foaf:surname>Lim</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n727">
+       <foaf:givenName>A.</foaf:givenName><foaf:surname>Liu</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/IRPYC8X2">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105020906555?origin=resultslist"/>
+        <z:repository>DOI.org (Crossref)</z:repository>
+        <z:accessDate>2026-11-28 15:40:09</z:accessDate>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>GPT feedback</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Learning motivation and preference</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Peer feedback</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Translation performance</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Tutor feedback</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105020906555?origin=resultslist">
+        <dcterms:title>Exploring the impact of diverse feedback sources on learners’ performance, motivation, and preference in a translation course: Tutor, peer, and GPT insight</dcterms:title>
+        <dcterms:abstract>Background Feedback, both human and computer-assisted, plays a critical role in scaffolding learners’ development, especially within the Zone of Proximal Development (ZPD) through interaction with more knowledgeable others. While recent studies have examined the role of Generative AI (GenAI) in supporting second language learning, its potential in translation pedagogy remains underexplored. Objectives This paper examines how GenAI feedback influences learners’ performance, motivation, and preferences in an ESL translation course. Based on the sociocultural theory, it emphasizes that all feedback sources should meet learners’ developmental needs. Methods This study adopted a mixed-methods quasi-experimental design, incorporating pre- and post-tests, a composite questionnaire, and semi-structured interviews. A total of 84 undergraduate students were randomly assigned to three ESL translation classes. At the initial stage, all participants received tutor feedback alongside unguided peer feedback. In the subsequent intervention phase, the Control Group (CG) continued with unguided peer feedback, the Experimental Group 1 (EG1) shifted to guided peer feedback, while the Experimental Group 2 (EG2) received AI-generated feedback in place of peer feedback. Tutor feedback remained consistent across all groups. This design facilitated both within-group and between-group comparisons, allowing the study to isolate the effects of feedback structure (guided vs. unguided peer feedback) and feedback source (peer/tutor vs. GenAI feedback). Results and conclusion The study found that guided peer feedback (EG1) led to the highest performance, significantly outperforming both unguided peer feedback (CG) and GenAI feedback (EG2). Although EG2’s performance lagged behind EG1, its learners showed the greatest increase in motivation. Feedback preferences ranked as: tutor &gt; guided peer &gt; GenAI &gt; unguided peer. Learners appreciated GenAI’s accuracy, but noted issues such as limited creativity and emotional connection. The study suggests that human feedback, particularly guided peer and tutor feedback, provided stronger emotional support and adaptive scaffolding, fostering deeper cognitive engagement and a more empathetic environment compared to GenAI, which is correlated with higher performance and preference gains. While qualitative responses praised GenAI for accurate and comprehensive feedback, learners identified challenges such as information overload, limited creativity, and lack of emotional connection. The study suggests a hybrid feedback strategy integrating GenAI with human interactions to enhance translation pedagogy. © 2025 Elsevier Ltd.</dcterms:abstract>
+        <dcterms:language>en</dcterms:language>
+        <bibo:shortTitle>Exploring the impact of diverse feedback sources on learners’ performance, motivation, and preference in a translation course</bibo:shortTitle>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001616034700005</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105020906555?origin=resultslist</bibo:uri>
+        <bibo:pages>102042</bibo:pages>
+        <bibo:doi>10.1016/j.tsc.2025.102042</bibo:doi>
+        <dcterms:creator rdf:nodeID="n738"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n738"/>
+                <rdf:li rdf:nodeID="n740"/>
+                <rdf:li rdf:nodeID="n741"/>
+                <rdf:li rdf:nodeID="n742"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n740"/>
+        <dcterms:creator rdf:nodeID="n741"/>
+        <dcterms:creator rdf:nodeID="n742"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>59</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Thinking Skills and Creativity</dcterms:title>
+                        <bibo:shortTitle>Thinking Skills and Creativity</bibo:shortTitle>
+                        <bibo:issn>18711871</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n738">
+       <foaf:givenName>L.</foaf:givenName><foaf:surname>Zhang</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n740">
+       <foaf:givenName>L.</foaf:givenName><foaf:surname>Li</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n741">
+       <foaf:givenName>J.</foaf:givenName><foaf:surname>Jiang</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n742">
+       <foaf:givenName>B.</foaf:givenName><foaf:surname>Zou</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/QJZQULHG">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105032562575?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n604"/>
+        <ctag:tagged rdf:nodeID="n656"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>educational norms</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>meaning mediation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>programmatic behaviour</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>sociotechnical infrastructure</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105032562575?origin=resultslist">
+        <dcterms:title>Programmable support: generative AI, behavioural influence, and the mediation of meaning in education</dcterms:title>
+        <dcterms:abstract>As generative AI becomes embedded in education, research has largely emphasised outputs, ethics, and performance, with less attention to how these systems shape learners’ conduct and dispositions through interaction. This conceptual paper addresses that gap by treating large language models (LLMs) not as neutral tools but as meaning-mediating infrastructures: interactive systems that organise what kinds of learning moves become easy, sensible, and repeatable, and how learners come to interpret effort, struggle, and success. Extending socio-cognitive accounts of feedback and norm perception through Luhmann’s systems theory, we introduce programmatic behaviour to describe how repeated engagement with structured environments–including AI systems–stabilises habitual orientations toward help-seeking, completion, and contestation. We also develop meaning mediation to explain how tone, pacing, dialogue structure, and closure shape the lived significance of error, progress, and competence in practice. On this basis, we outline three heuristic trajectories that may emerge through sustained LLM use–supportive, corrosive, and manipulative patterns–showing how behavioural drift is co-produced by interaction design and institutional framing. The paper argues that evaluating generative AI in education therefore requires attention to interactional defaults and their normative effects, and it proposes an AI literacy agenda centred on noticing and steering participation within AI-mediated infrastructures. © 2026 The Author(s). Published by Informa UK Limited, trading as Taylor &amp; Francis Group.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001712159500001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105032562575?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1080/17439884.2026.2642199</bibo:doi>
+        <dcterms:creator rdf:nodeID="n753"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n753"/><rdf:li rdf:nodeID="n755"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n755"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Learning, Media and Technology</dcterms:title>
+                        <bibo:issn>1743-9884</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n753">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Watson</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n755">
+       <foaf:givenName>M.</foaf:givenName><foaf:surname>Ennion</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/3FB26CQK">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/85214688908?origin=resultslist"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>democracy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n684"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>algosphere</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>digital public sphere</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>generative artificial intelligence (AI)</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>mass public opinion</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>synthetisation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>tyranny of the majority</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/85214688908?origin=resultslist">
+        <dcterms:title>Mass public opinion: algorithmic colonisation and synthetisation of the public sphere</dcterms:title>
+        <dcterms:abstract>This paper examines the strategic change in the manipulation of public opinion through algorithmic colonisation, technological imperialism, data generation and the creation of synthetic content. This is utilised by government organisations, big tech corporations and economic powers to threaten the integrity of democracy via the alteration of the processes of rationalisation and meaning-making, as well as the communication flows involved, which leads to the appearance of social pathologies, anomalies and distortions in the digital public sphere. The aim of this paper is to show the main strategies related to disruptive digital technologies for the creation of meaning and the manipulation of public opinion and, especially, critique the impacts and challenges for public opinion and democracy underlying this new algorithmised, synthetised and mass democratic context. © (2024), (CIDOB (Barcelona centre for international affairs)). All Rights Reserved.</dcterms:abstract>
+        <bibo:shortTitle>Opinión pública masiva: colonización algorítmica y sintetificación de la esfera pública</bibo:shortTitle>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/85214688908?origin=resultslist</bibo:uri>
+        <bibo:pages>73-95</bibo:pages>
+        <bibo:doi>10.24241/rcai.2024.138.3.73</bibo:doi>
+        <dcterms:creator rdf:nodeID="n765"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n765"/><rdf:li rdf:nodeID="n767"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n767"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2024</dcterms:date>
+                <bibo:issue>138</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Revista CIDOB d'Afers Internacionals</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n765">
+       <foaf:givenName>C.S.</foaf:givenName><foaf:surname>García</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n767">
+       <foaf:givenName>P.</foaf:givenName><foaf:surname>Calvo</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/MAYTAFLL">
+        <res:resource rdf:resource="info:doi/10.1145/3706598.3713670"/>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:Article rdf:about="info:doi/10.1145/3706598.3713670">
+        <dcterms:title>Autoethnographic Insights from Neurodivergent GAI &quot;Power Users&quot;</dcterms:title>
+        <dcterms:abstract>Generative AI (AI) has become ubiquitous in both daily and professional life, with emerging research demonstrating its potential as a tool for accessibility. Neurodivergent people, often left out by existing accessibility technologies, develop their own ways of navigating normative expectations. GAI offers new opportunities for access, but it is important to understand how neurodivergent &quot;power users&quot;-successful early adopters-engage with it and the challenges they face. Further, we must understand how marginalization and intersectional identities influence their interactions with GAI. Our autoethnography, enhanced by privacy-preserving GAI-based diaries and interviews, reveals the intricacies of using GAI to navigate normative environments and expectations. Our findings demonstrate how GAI can both support and complicate tasks like code-switching, emotional regulation, and accessing information. We show that GAI can help neurodivergent users to reclaim their agency in systems that diminish their autonomy and self-determination. However, challenges such as balancing authentic self-expression with societal conformity, alongside other risks, create barriers to realizing GAI's full potential for accessibility.</dcterms:abstract>
+        <dcterms:source>WOS:001501406100168</dcterms:source>
+        <bibo:presentedAt>
+            <bibo:Conference>
+                <dcterms:title>PROCEEDINGS OF THE 2025 CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYTEMS, CHI 2025</dcterms:title>
+            </bibo:Conference>
+        </bibo:presentedAt>
+        <bibo:doi>10.1145/3706598.3713670</bibo:doi>
+        <dcterms:creator rdf:nodeID="n779"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n779"/>
+                <rdf:li rdf:nodeID="n781"/>
+                <rdf:li rdf:nodeID="n782"/>
+                <rdf:li rdf:nodeID="n783"/>
+                <rdf:li rdf:nodeID="n784"/>
+                <rdf:li rdf:nodeID="n785"/>
+                <rdf:li rdf:nodeID="n786"/>
+                <rdf:li rdf:nodeID="n787"/>
+                <rdf:li rdf:nodeID="n788"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n781"/>
+        <dcterms:creator rdf:nodeID="n782"/>
+        <dcterms:creator rdf:nodeID="n783"/>
+        <dcterms:creator rdf:nodeID="n784"/>
+        <dcterms:creator rdf:nodeID="n785"/>
+        <dcterms:creator rdf:nodeID="n786"/>
+        <dcterms:creator rdf:nodeID="n787"/>
+        <dcterms:creator rdf:nodeID="n788"/>
+        <dcterms:isPartOf>
+            <bibo:Proceedings>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:isbn13>979-8-4007-1394-1</bibo:isbn13>
+            </bibo:Proceedings>
+        </dcterms:isPartOf>
+    </bibo:Article>
+    <foaf:Person rdf:nodeID="n779">
+       <foaf:givenName>K</foaf:givenName><foaf:surname>Glazko</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n781">
+       <foaf:givenName>J</foaf:givenName><foaf:surname>Cha</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n782">
+       <foaf:givenName>A</foaf:givenName><foaf:surname>Lewis</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n783">
+       <foaf:givenName>B</foaf:givenName><foaf:surname>Kosa</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n784">
+       <foaf:givenName>BL</foaf:givenName><foaf:surname>Wimer</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n785">
+       <foaf:givenName>A</foaf:givenName><foaf:surname>Zheng</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n786">
+       <foaf:givenName>YW</foaf:givenName><foaf:surname>Zheng</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n787">
+       <foaf:givenName>J</foaf:givenName><foaf:surname>Mankoff</foaf:surname>
+    </foaf:Person>
+    <foaf:Organization rdf:nodeID="n788">
+       <foaf:name>ACM</foaf:name>
+    </foaf:Organization>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/CBXGJRBW">
+        <res:resource rdf:resource="info:doi/10.1145/3715275.3732217"/>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:Article rdf:about="info:doi/10.1145/3715275.3732217">
+        <dcterms:title>Impact of Agent-Generated Rationales on Online Social Conformity</dcterms:title>
+        <dcterms:abstract>Social conformity, in which individuals adjust their opinions to align with the majority, is a widely established phenomenon. As digital agents are increasingly integrated into group decision-making, while also having shown to convincingly present misinformation, it is crucial to understand their impact on online social conformity. In this paper, we investigate the effects of a large language modelpowered agent on social conformity in an online multiple-choice quiz (Nu = 80). We present participants with an agent's rationale for both informative (objective) and normative (subjective) questions. We collected participants' judgements and confidence both prior to and following the presentation of both the agent's judgement and rationale, as well as a fabricated distribution of other people's judgements. Our results replicate majority conformance and show a significant influence of agent rationale on conformity. We discuss the implications of our results for the integration of LLM-based agents into people's everyday decision-making tasks.</dcterms:abstract>
+        <dcterms:source>WOS:001543679300204</dcterms:source>
+        <bibo:pages>3369-3383</bibo:pages>
+        <bibo:presentedAt>
+            <bibo:Conference>
+                <dcterms:title>PROCEEDINGS OF THE 2025 ACM CONFERENCE ON FAIRNESS, ACCOUNTABILITY, AND TRANSPARENCY, ACM FACCT 2025</dcterms:title>
+            </bibo:Conference>
+        </bibo:presentedAt>
+        <bibo:doi>10.1145/3715275.3732217</bibo:doi>
+        <dcterms:creator rdf:nodeID="n793"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n793"/>
+                <rdf:li rdf:nodeID="n795"/>
+                <rdf:li rdf:nodeID="n796"/>
+                <rdf:li rdf:nodeID="n797"/>
+                <rdf:li rdf:nodeID="n798"/>
+                <rdf:li rdf:nodeID="n799"/>
+                <rdf:li rdf:nodeID="n800"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n795"/>
+        <dcterms:creator rdf:nodeID="n796"/>
+        <dcterms:creator rdf:nodeID="n797"/>
+        <dcterms:creator rdf:nodeID="n798"/>
+        <dcterms:creator rdf:nodeID="n799"/>
+        <dcterms:creator rdf:nodeID="n800"/>
+        <dcterms:isPartOf>
+            <bibo:Proceedings>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:isbn13>979-8-4007-1482-5</bibo:isbn13>
+            </bibo:Proceedings>
+        </dcterms:isPartOf>
+    </bibo:Article>
+    <foaf:Person rdf:nodeID="n793">
+       <foaf:givenName>S</foaf:givenName><foaf:surname>de Jong</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n795">
+       <foaf:givenName>RM</foaf:givenName><foaf:surname>Jacobsen</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n796">
+       <foaf:givenName>J</foaf:givenName><foaf:surname>Wester</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n797">
+       <foaf:givenName>S</foaf:givenName><foaf:surname>Wijenayake</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n798">
+       <foaf:givenName>J</foaf:givenName><foaf:surname>Goncalves</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n799">
+       <foaf:givenName>N</foaf:givenName><foaf:surname>van Berkel</foaf:surname>
+    </foaf:Person>
+    <foaf:Organization rdf:nodeID="n800">
+       <foaf:name>ACM</foaf:name>
+    </foaf:Organization>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/RULAGX4S">
+        <res:resource rdf:resource="info:doi/10.1080/09585192.2025.2512555"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1080/09585192.2025.2512555">
+        <dcterms:title>How employee-generative AI collaboration affects employees work and family outcomes? The relationship instrumentality perspective</dcterms:title>
+        <dcterms:abstract>Employee-generative artificial intelligence (GenAI) collaboration is becoming increasingly common in the workplace, profoundly impacting the instrumentality of relationships with colleagues. Drawing on social exchange theory, this study investigates how and when employee-GenAI collaboration influences employees' helping behavior and family involvement through the instrumentality of work relationships. The results from a three-wave longitudinal survey study in China indicated that employee-GenAI collaboration is negatively related to the perceived instrumentality of work relationships and helping behavior and positively related to family involvement. The perceived instrumentality of work relationships plays a mediating role in employee-GenAI collaboration, helping behaviors, and family involvement. Furthermore, the perceived credibility of GenAI not only moderates the relationship between employee-GenAI collaboration and the perceived instrumentality of work relationships, but also moderates the mediating role of the perceived instrumentality of work relationships. Finally, the theoretical and practical implications of this study are discussed.</dcterms:abstract>
+        <dcterms:source>WOS:001501214900001</dcterms:source>
+        <bibo:pages>1431-1457</bibo:pages>
+        <bibo:doi>10.1080/09585192.2025.2512555</bibo:doi>
+        <dcterms:creator rdf:nodeID="n806"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n806"/>
+                <rdf:li rdf:nodeID="n808"/>
+                <rdf:li rdf:nodeID="n809"/>
+                <rdf:li rdf:nodeID="n810"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n808"/>
+        <dcterms:creator rdf:nodeID="n809"/>
+        <dcterms:creator rdf:nodeID="n810"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 APR 28</dcterms:date>
+                <bibo:volume>36</bibo:volume>
+                <bibo:issue>8</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>INTERNATIONAL JOURNAL OF HUMAN RESOURCE MANAGEMENT</dcterms:title>
+                        <bibo:issn>0958-5192</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n806">
+       <foaf:givenName>JM</foaf:givenName><foaf:surname>Li</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n808">
+       <foaf:givenName>HY</foaf:givenName><foaf:surname>Wu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n809">
+       <foaf:givenName>RX</foaf:givenName><foaf:surname>Zhang</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n810">
+       <foaf:givenName>TJ</foaf:givenName><foaf:surname>Wu</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/HND4GQPB">
+        <res:resource rdf:resource="info:doi/10.46481/asr.2025.4.3.301"/>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.46481/asr.2025.4.3.301">
+        <dcterms:title>Persuasive power of artificial intelligence-generated ads: exploring online behaviour among Gen Z internet users in Nigeria</dcterms:title>
+        <dcterms:abstract>Advertisements created by artificial intelligence (AI) models are becoming increasingly common in digital marketing, prompting inquiries about their impact on consumer behavior. This research analyzes the effectiveness of AI-created advertisements among Generation Z (Gen Z) Nigerian online users, a group recognized for its significant online activity and distinctive behaviour patterns. The study examines key elements such as personalization, emotional attraction, platform-specific differences, and trust to analyze how these advertisements affect user behavior. Using persuasive technology and a mixed-method strategy, the study integrated an extensive examination of 25 pertinent studies obtained from Google Scholar, IEEE Xplore, and SpringerLink databases with a survey of 205 Gen Z participants carried out over six months (July-December 2024). Data were examined to identify trends in user feedback across various platforms, emotional resonance, and demographic traits. The outcome of the research indicated that personalization and emotional resonance greatly improve the effectiveness of AI-generated advertisements, with humour and relatability having especially strong effects. Instagram and TikTok became the leading platforms, with gender disparities showing a bit more engagement from male users. Even with a fair amount of trust in these advertisements, doubt continues to be a significant obstacle to wider acceptance. The research uncovered that AI-created ads have a moderate impact on the online behaviour of Gen Z Nigerians, indicating significant room for enhancement. This study adds to the expanding understanding of artificial intelligence's influence in contemporary marketing and its effects on society.&lt;br /&gt; (c) 2025 The Author(s). Published by the Nigerian Society of Physical Sciences under the terms of the Creative Commons Attribution 4.0 International license. Further distribution of this work must maintain attribution to the author(s) and the published article's title, journal citation, and DOI.</dcterms:abstract>
+        <dcterms:source>WOS:001710484700005</dcterms:source>
+        <bibo:doi>10.46481/asr.2025.4.3.301</bibo:doi>
+        <dcterms:creator rdf:nodeID="n816"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n816"/><rdf:li rdf:nodeID="n818"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n818"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 DEC</dcterms:date>
+                <bibo:volume>4</bibo:volume>
+                <bibo:issue>3</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>AFRICAN SCIENTIFIC REPORTS</dcterms:title>
+                        <bibo:issn>2955-1625</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n816">
+       <foaf:givenName>IN</foaf:givenName><foaf:surname>Ogbaga</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n818">
+       <foaf:givenName>HF</foaf:givenName><foaf:surname>Nweke</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/HSASICVC">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105003226612?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105003226612?origin=resultslist">
+        <dcterms:title>The impact of AI-enhanced natural language processing tools on writing proficiency: an analysis of language precision, content summarization, and creative writing facilitation</dcterms:title>
+        <dcterms:abstract>Artificial intelligence is revolutionizing the education landscape and has been widely applied to language teaching and learning. This study investigates the transformative potential of AI-driven Natural Language Processing (NLP) tools in enhancing writing proficiency, focusing on language precision, content summarization, and creative writing facilitation. Through a meticulously designed experimental setup and a robust theoretical framework that integrates cognitive, sociocultural, human-computer interaction (HCI), and user experience (UX) design theories, the research examines how AI technologies can enhance writing skills, particularly in the context of English as a Foreign Language (EFL) education. By implementing tailored interventions and utilizing a diverse range of AI-powered tools, participants engage in targeted activities to refine various aspects of writing. The study employs a pretest-posttest design with participant random assignment to assess the effectiveness of the interventions. Data analysis includes a combination of descriptive statistics, inferential tests, and qualitative feedback analysis to evaluate writing proficiency enhancements and learners' perceptions. The findings reveal that the group receiving treatment to improve Language Precision through the use of AI-enhanced tools for grammar checking, vocabulary enhancement, and sentence structure refinement demonstrated superior improvements in writing proficiency compared to other groups. Theoretically, this study elucidates how AI-driven NLP tools influence writing proficiency by integrating cognitive, sociocultural, HCI, and UX theories. Pedagogically, it provides insights for instructional practices by illustrating how AI tools can enhance language precision, content summarization, and creative writing, with an emphasis on personalized learning experiences.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001350455600001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105003226612?origin=resultslist</bibo:uri>
+        <bibo:pages>8055-8086</bibo:pages>
+        <bibo:doi>10.1007/s10639-024-13145-5</bibo:doi>
+        <dcterms:creator rdf:nodeID="n824"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n824"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 APR</dcterms:date>
+                <bibo:volume>30</bibo:volume>
+                <bibo:issue>6</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>EDUCATION AND INFORMATION TECHNOLOGIES</dcterms:title>
+                        <bibo:issn>1360-2357</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n824">
+       <foaf:givenName>D</foaf:givenName><foaf:surname>Zhao</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/ECPCRHQ8">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105054379857?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105054379857?origin=resultslist">
+        <dcterms:title>Generative AI and linguistic diversity in academic writing and publishing: Perspectives from World Englishes</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105054379857?origin=resultslist</bibo:uri>
+        <bibo:pages>265-289</bibo:pages>
+        <bibo:doi>10.1075/jerpp.00035.ugw</bibo:doi>
+        <dcterms:creator rdf:nodeID="n831"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n831"/>
+                <rdf:li rdf:nodeID="n833"/>
+                <rdf:li rdf:nodeID="n834"/>
+                <rdf:li rdf:nodeID="n835"/>
+                <rdf:li rdf:nodeID="n836"/>
+                <rdf:li rdf:nodeID="n837"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n833"/>
+        <dcterms:creator rdf:nodeID="n834"/>
+        <dcterms:creator rdf:nodeID="n835"/>
+        <dcterms:creator rdf:nodeID="n836"/>
+        <dcterms:creator rdf:nodeID="n837"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>6</bibo:volume>
+                <bibo:issue>2</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Journal of English for Research Publication Purposes</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n831">
+       <foaf:givenName>K.</foaf:givenName><foaf:surname>Ugwuanyi</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n833">
+       <foaf:givenName>C.</foaf:givenName><foaf:surname>Mair</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n834">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Dovchin</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n835">
+       <foaf:givenName>I.</foaf:givenName><foaf:surname>Erdocia</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n836">
+       <foaf:givenName>M.</foaf:givenName><foaf:surname>Kuteeva</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n837">
+        <foaf:givenName>E.</foaf:givenName>
+        <foaf:surname>Airemionkhale</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/5PEDS2VR">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105018215541?origin=resultslist"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105018215541?origin=resultslist">
+        <dcterms:title>AI for all? Exploring college student inequalities in generative artificial intelligence performance with Bourdieu’s theory of practice</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105018215541?origin=resultslist</bibo:uri>
+        <bibo:pages>3297-3315</bibo:pages>
+        <bibo:doi>10.1080/10494820.2025.2565680</bibo:doi>
+        <dcterms:creator rdf:nodeID="n843"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n843"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>34</bibo:volume>
+                <bibo:issue>5</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Interactive Learning Environments</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n843">
+       <foaf:givenName>Y.</foaf:givenName><foaf:surname>Tang</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/YKFNR5QR">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105039754293?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105039754293?origin=resultslist">
+        <dcterms:title>Reducing social distance through generative AI: instructional leadership in grammar-dominated Spanish curricula in Chinese universities</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105039754293?origin=resultslist</bibo:uri>
+        <bibo:pages>1-13</bibo:pages>
+        <bibo:doi>10.3389/feduc.2026.1759284</bibo:doi>
+        <dcterms:creator rdf:nodeID="n850"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n850"/><rdf:li rdf:nodeID="n852"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n852"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>11</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                       <dcterms:title>Frontiers in Education</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n850">
+       <foaf:givenName>M.</foaf:givenName><foaf:surname>Wu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n852">
+       <foaf:givenName>Z.</foaf:givenName><foaf:surname>Chen</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/IRP4LLW7">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105018204574?origin=resultslist"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105018204574?origin=resultslist">
+        <dcterms:title>When an AI “Agentforce” enters the workforce: generative AI, employment relations, and the changing social contract</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105018204574?origin=resultslist</bibo:uri>
+        <bibo:pages>35-43</bibo:pages>
+        <bibo:doi>10.1007/s41469-025-00196-2</bibo:doi>
+        <dcterms:creator rdf:nodeID="n858"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n858"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>15</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Journal of Organization Design</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n858">
+       <foaf:givenName>M.</foaf:givenName><foaf:surname>Valentine</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/6JPLPXVQ">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105020640701?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105020640701?origin=resultslist">
+        <dcterms:title>A scoping review of AI-mediated informal language learning: Mapping out the terrain and identifying future directions</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105020640701?origin=resultslist</bibo:uri>
+        <bibo:pages>111-130</bibo:pages>
+        <bibo:doi>10.1017/S0958344025100359</bibo:doi>
+        <dcterms:creator rdf:nodeID="n865"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n865"/><rdf:li rdf:nodeID="n867"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n867"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>38</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                       <dcterms:title>ReCALL</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n865">
+       <foaf:givenName>G.L.</foaf:givenName><foaf:surname>Liu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n867">
+       <foaf:givenName>X.</foaf:givenName><foaf:surname>Zhao</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/I2TZ4FJE">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105026581481?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n684"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105026581481?origin=resultslist">
+        <dcterms:title>Reimagining third places: the role of GenAI robots in shaping interaction and trust in a polarized society</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105026581481?origin=resultslist</bibo:uri>
+        <bibo:pages>6-15</bibo:pages>
+        <bibo:doi>10.1108/JSM-08-2025-0547</bibo:doi>
+        <dcterms:creator rdf:nodeID="n873"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n873"/>
+                <rdf:li rdf:nodeID="n875"/>
+                <rdf:li rdf:nodeID="n876"/>
+                <rdf:li rdf:nodeID="n877"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n875"/>
+        <dcterms:creator rdf:nodeID="n876"/>
+        <dcterms:creator rdf:nodeID="n877"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>40</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Journal of Services Marketing</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n873">
+       <foaf:givenName>S.</foaf:givenName><foaf:surname>Paluch</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n875">
+       <foaf:givenName>J.</foaf:givenName><foaf:surname>Wirtz</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n876">
+       <foaf:givenName>V.</foaf:givenName><foaf:surname>Pitardi</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n877">
+       <foaf:givenName>W.H.</foaf:givenName><foaf:surname>Kunz</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/5FNA6P43">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/85183414252?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n634"/>
+        <ctag:tagged rdf:nodeID="n594"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/85183414252?origin=resultslist">
+        <dcterms:title>Diversity and language technology: how language modeling bias causes epistemic injustice</dcterms:title>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/85183414252?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1007/s10676-023-09742-6</bibo:doi>
+        <dcterms:creator rdf:nodeID="n883"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n883"/>
+                <rdf:li rdf:nodeID="n885"/>
+                <rdf:li rdf:nodeID="n886"/>
+                <rdf:li rdf:nodeID="n887"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n885"/>
+        <dcterms:creator rdf:nodeID="n886"/>
+        <dcterms:creator rdf:nodeID="n887"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2024</dcterms:date>
+                <bibo:volume>26</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Ethics and Information Technology</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n883">
+       <foaf:givenName>P.</foaf:givenName><foaf:surname>Helm</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n885">
+       <foaf:givenName>G.</foaf:givenName><foaf:surname>Bella</foaf:surname>
+    </foaf:Person>
+    <foaf:Organization rdf:nodeID="n886">
+       <foaf:name>G. Koch</foaf:name>
+    </foaf:Organization>
+    <foaf:Person rdf:nodeID="n887">
+       <foaf:givenName>F.</foaf:givenName><foaf:surname>Giunchiglia</foaf:surname>
+    </foaf:Person>
+</rdf:RDF>

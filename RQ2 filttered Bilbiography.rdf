@@ -1,0 +1,2606 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:res="http://purl.org/vocab/resourcelist/schema#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:ctag="http://commontag.org/ns#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bibo="http://purl.org/ontology/bibo/"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/">
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/JQV5RTI7">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/85183620669?origin=resultslist"/>
+        <z:accessDate>2023-01-01</z:accessDate>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ALGORITHMS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>artificial intelligence (AI)</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>chatbots</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>DECISION-MAKING</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15267"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>DIGITAL TRANSFORMATION</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15269"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>generative artificial intelligence (GAI)</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>IMPACT</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>OpenAI</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15274"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>technology, adoption</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>technostress</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>TECHNOSTRESS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>USERS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/85183620669?origin=resultslist">
+        <dcterms:title>The dark side of generative artificial intelligence: A critical analysis of controversies and risks of ChatGPT</dcterms:title>
+        <dcterms:abstract>Objective: The objective of the article is to provide a comprehensive identification and understanding of the challenges and opportunities associated with the use of generative artificial intelligence (GAI) in business. This study sought to develop a conceptual framework that gathers the negative aspects of GAI development in management and economics, with a focus on ChatGPT.Research Design &amp; Methods: The study employed a narrative and critical literature review and developed a conceptual framework based on prior literature. We used a line of deductive reasoning in formulating our theoretical framework to make the study's overall structure rational and productive. Therefore, this article should be viewed as a conceptual article that highlights the controversies and threats of GAI in management and economics, with ChatGPT as a case study.Findings: Based on the conducted deep and extensive query of academic literature on the subject as well as professional press and Internet portals, we identified various controversies, threats, defects, and disadvantages of GAI, in particular ChatGPT. Next, we grouped the identified threats into clusters to summarize the seven main threats we see. In our opinion they are as follows: (i) no regulation of the AI market and urgent need for regulation, (ii) poor quality, lack of quality control, disinformation, deepfake content, algorithmic bias, (iii) automation spurred job losses, (iv) personal data violation, social surveillance, and privacy violation, (v) social manipulation, weakening ethics and goodwill, (vi) widening socio-economic inequalities, and (vii) AI technostress.Implications &amp; Recommendations: It is important to regulate the AI/GAI market. Advocating for the regulation of the AI market is crucial to ensure a level playing field, promote fair competition, protect intellectual property rights and privacy, and prevent potential geopolitical risks. The changing job market requires workers to continuously acquire new (digital) skills through education and retraining. As the training of AI systems becomes a prominent job category, it is important to adapt and take advantage of new opportunities. To mitigate the risks related to personal data violation, social surveillance, and privacy violation, GAI developers must prioritize ethical considerations and work to develop systems that prioritize user privacy and security. To avoid social manipulation and weaken ethics and goodwill, it is important to implement responsible AI practices and ethical guidelines: transparency in data usage, bias mitigation techniques, and monitoring of generated content for harmful or misleading information.Contribution &amp; Value Added: This article may aid in bringing attention to the significance of resolving the ethical and legal considerations that arise from the use of GAI and ChatGPT by drawing attention to the controversies and hazards associated with these technologies.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001045130500001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/85183620669?origin=resultslist</bibo:uri>
+        <bibo:pages>7-30</bibo:pages>
+        <bibo:doi>10.15678/EBER.2023.110201</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15253"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15253"/>
+                <rdf:li rdf:nodeID="n15255"/>
+                <rdf:li rdf:nodeID="n15256"/>
+                <rdf:li rdf:nodeID="n15257"/>
+                <rdf:li rdf:nodeID="n15258"/>
+                <rdf:li rdf:nodeID="n15259"/>
+                <rdf:li rdf:nodeID="n15260"/>
+                <rdf:li rdf:nodeID="n15261"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15255"/>
+        <dcterms:creator rdf:nodeID="n15256"/>
+        <dcterms:creator rdf:nodeID="n15257"/>
+        <dcterms:creator rdf:nodeID="n15258"/>
+        <dcterms:creator rdf:nodeID="n15259"/>
+        <dcterms:creator rdf:nodeID="n15260"/>
+        <dcterms:creator rdf:nodeID="n15261"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2023</dcterms:date>
+                <bibo:volume>11</bibo:volume>
+                <bibo:issue>2</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>ENTREPRENEURIAL BUSINESS AND ECONOMICS REVIEW</dcterms:title>
+                        <bibo:issn>2353-883X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15253">
+       <foaf:givenName>Krzysztof</foaf:givenName><foaf:surname>Wach</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15255">
+        <foaf:givenName>Cong Doanh</foaf:givenName>
+        <foaf:surname>Duong</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15256">
+       <foaf:givenName>Joanna</foaf:givenName><foaf:surname>Ejdys</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15257">
+        <foaf:givenName>Ruta</foaf:givenName>
+        <foaf:surname>Kazlauskaite</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15258">
+        <foaf:givenName>Pawel</foaf:givenName>
+        <foaf:surname>Korzynski</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15259">
+        <foaf:givenName>Grzegorz</foaf:givenName>
+        <foaf:surname>Mazurek</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15260">
+        <foaf:givenName>Joanna</foaf:givenName>
+        <foaf:surname>Paliszkiewicz</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15261">
+       <foaf:givenName>Ewa</foaf:givenName><foaf:surname>Ziemba</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15265">
+       <ctag:label>ChatGPT</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15267">
+       <ctag:label>digital transformation</ctag:label>
+    </ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n15269"><ctag:label>duda</ctag:label></ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n15272"><ctag:label>leido</ctag:label></ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15274">
+       <ctag:label>technology adoption</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/AC822GTP">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105030083796?origin=resultslist"/>
+        <z:accessDate>2026-02-28</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Asia</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15269"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>education</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>generative artificial intelligence</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>literacy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>literature review</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15295"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>responsible AI</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>spatiotemporal analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>sustainability</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105030083796?origin=resultslist">
+        <dcterms:title>Mapping the Landscape of Generative Artificial Intelligence Literacy: A Systematic Review Toward Social, Ethical, and Sustainable AI Adoption</dcterms:title>
+        <dcterms:abstract>The rapid expansion of generative artificial intelligence across educational, professional, and societal domains has intensified the need for a clear understanding of generative artificial intelligence literacy. Although scholarly interest in this topic has grown substantially in recent years, existing research remains dispersed across disciplines, limiting both theoretical consolidation and practical guidance. This study maps the scientific literature on generative artificial intelligence literacy by identifying its underlying thematic structure. A systematic literature review was conducted following PRISMA 2020 guidelines. We retrieved 40 peer-reviewed journal articles published between 2023 and 2025 from the Web of Science and Scopus databases. Topic modeling using Latent Dirichlet Allocation was applied to the full texts, with inter-rater reliability validation achieving substantial agreement (Cohen's kappa = 0.78). The analysis revealed four interrelated thematic areas: ethical foundations (40%), educational use (32.5%), adoption and interaction (12.5%), and evaluation (15%). Geographic analysis showed notable concentration in Asia (50%) and educational settings (47.5%), with limited representation in healthcare, government, and industry sectors. Two critical gaps emerged: the scarcity of validated measurement instruments and a persistent disconnect between expert ethical frameworks and users' ethical awareness. These findings provide a structured foundation for researchers, educators, and policymakers to develop evidence-based interventions and support the sustainable adoption of generative artificial intelligence technologies.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001688115200001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105030083796?origin=resultslist</bibo:uri>
+        <bibo:doi>10.3390/su18031429</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15284"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15284"/>
+                <rdf:li rdf:nodeID="n15286"/>
+                <rdf:li rdf:nodeID="n15287"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15286"/>
+        <dcterms:creator rdf:nodeID="n15287"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 JAN 31</dcterms:date>
+                <bibo:volume>18</bibo:volume>
+                <bibo:issue>3</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>SUSTAINABILITY</dcterms:title>
+                        <bibo:issn>2071-1050</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15284">
+        <foaf:givenName>Patricio</foaf:givenName>
+        <foaf:surname>Ramirez-Correa</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15286">
+        <foaf:givenName>Elizabeth E.</foaf:givenName>
+        <foaf:surname>Grandon</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15287">
+        <foaf:givenName>Ari Melo</foaf:givenName>
+        <foaf:surname>Mariano</foaf:surname>
+    </foaf:Person>
+   <ctag:UserTag rdf:nodeID="n15288"><ctag:label>add</ctag:label></ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15289">
+       <ctag:label>artificial intelligence</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15295">
+       <ctag:label>policy making</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/NMX5KKYX">
+        <res:resource rdf:resource="info:doi/10.1016/j.technovation.2025.103266"/>
+        <z:accessDate>2025-06-27</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Attitudes</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Discursive strategies</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Emotion objects</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Emotions</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Higher education</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Public attitudes</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Public engagement</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Public narratives</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Public understanding</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>SCIENCE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15318"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Science fiction</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Stakeholders</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Storytelling</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1016/j.technovation.2025.103266">
+        <dcterms:title>AI narratives model: Social perception of artificial intelligence</dcterms:title>
+        <dcterms:abstract>Narratives surrounding Artificial Intelligence (AI) shape its societal reception, technological development, and regulatory framing. This article proposes a theoretical model to interpret these narratives, especially in the context of growing public engagement with generative AI technologies. The model is structured along three key coordinates: apocalypse, assistance and transcendence. Transitions between them are understood through two dominant narrative frames: the Pandora's Box frame (associated with loss of control), and the Social Progress frame (associated with the improvement of human life), each tending toward dystopian and utopian extremes, respectively. Based on this model, two questions are addressed: What types of AI stories predominate in popular culture? And do audiences actually align with them? To answer these, two empirical analyses are conducted. First, a review of the 300 highest-grossing science fiction films in North America reveals a rich variety of narratives across the entire spectrum, rather than clustering around opposing extremes. Second, focus group discussions with categorized audiences of varying levels of familiarity with AI technology show that they align progressively along the narrative spectrum: the general public tends toward apocalyptic framings, the interested public (in science and technology) focuses on assistance narratives, and the engaged public embraces improvement scenarios. This sequential distribution suggests a strong correlation between AI proximity and narrative positioning, with greater engagement associated with more positive -yet nuanced- views of AI. The model opens multiple avenues for future research, including the use of wider data sources, cross-cultural comparisons, longitudinal studies, tracking of narrative shifts, and focused analyses of more complex representations.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001513948100002</dcterms:source>
+        <bibo:doi>10.1016/j.technovation.2025.103266</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15304"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15304"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 AUG</dcterms:date>
+                <bibo:volume>146</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TECHNOVATION</dcterms:title>
+                        <bibo:issn>0166-4972</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15304">
+       <foaf:givenName>Elena</foaf:givenName><foaf:surname>Denia</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15306">
+       <ctag:label>Artificial intelligence</ctag:label>
+    </ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n15308"><ctag:label>bueno</ctag:label></ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15318">
+       <ctag:label>Science communication</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/HRMC7T2D">
+        <res:resource rdf:resource="info:doi/10.3389/frai.2025.1565927"/>
+        <z:accessDate>2025-05-18</z:accessDate>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>acceptance resistance framework</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15330"/>
+        <ctag:tagged rdf:nodeID="n15269"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>EMOTION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>FEAR APPEALS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>generative AI adoption</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>INFORMATION-TECHNOLOGY</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>MODEL</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PERCEIVED EASE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>protection motivation theory</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>PROTECTION MOTIVATION THEORY</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>social exchange theory (SET)</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>technology adoption model</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>TRUST</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>USER ACCEPTANCE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.3389/frai.2025.1565927">
+        <dcterms:title>Understanding acceptance and resistance toward generative AI technologies: a multi-theoretical framework integrating functional, risk, and sociolegal factors</dcterms:title>
+        <dcterms:abstract>This study explores the factors influencing college students' acceptance and resistance toward generative AI technologies by integrating three theoretical frameworks: the Technology Acceptance Model (TAM), Protection Motivation Theory (PMT), and Social Exchange Theory (SET). Using data from 407 respondents collected through a structured survey, the study employed Structural Equation Modeling (SEM) to examine how functional factors (perceived usefulness, ease of use, and reliability), risk factors (privacy concerns, data security, and ethical issues), and sociolegal factors (trust in governance and regulatory frameworks) impact user attitudes. Results revealed that functional factors significantly enhanced acceptance while reducing resistance, whereas risk factors amplified resistance and negatively influenced acceptance. Sociolegal factors emerged as critical mediators, mitigating the negative impact of perceived risks and reinforcing the positive effects of functional perceptions. The study responds to prior feedback by offering a more integrated theoretical framework, clearly articulating how TAM, PMT, and SET interact to shape user behavior. It also acknowledges the limitations of using a student sample and discusses the broader applicability of the findings to other demographics, such as professionals and non-academic users. Additionally, the manuscript now highlights demographic diversity, including variations in age, gender, and academic discipline, as relevant to AI adoption patterns. Ethical concerns, including algorithmic bias, data ownership, and the labor market impact of AI, are addressed to offer a more holistic understanding of resistance behavior. Policy implications have been expanded with actionable recommendations such as AI bias mitigation strategies, clearer data ownership protections, and workforce reskilling programs. The study also compares global regulatory frameworks like the GDPR and the U.S. AI Bill of Rights, reinforcing its practical relevance. Furthermore, it emphasizes that user attitudes toward AI are dynamic and likely to evolve, suggesting the need for longitudinal studies to capture behavioral adaptation over time. By bridging theory and practice, this research contributes to the growing discourse on responsible and equitable AI adoption in higher education, offering valuable insights for developers, policymakers, and academic institutions aiming to foster ethical and inclusive technology integration.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001488265800001</dcterms:source>
+        <bibo:doi>10.3389/frai.2025.1565927</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15327"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15327"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 APR 28</dcterms:date>
+                <bibo:volume>8</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>FRONTIERS IN ARTIFICIAL INTELLIGENCE</dcterms:title>
+                        <bibo:issn>2624-8212</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15327">
+        <foaf:givenName>Priyanka</foaf:givenName>
+        <foaf:surname>Shrivastava</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15330">
+       <ctag:label>ARTIFICIAL-INTELLIGENCE</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/M3W3YHL7">
+        <res:resource rdf:resource="info:doi/10.1016/j.techsoc.2025.103197"/>
+        <z:accessDate>2025-12-25</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ANTMN</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Lexicon</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>nationalism</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15355"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1016/j.techsoc.2025.103197">
+        <dcterms:title>Artificial intelligence and digital Nationalism: A social media discourse analysis</dcterms:title>
+        <dcterms:abstract>Amid the rapid advancement of generative artificial intelligence (AI), public perceptions and emotional attitudes toward AI have become increasingly complex. Existing research has predominantly focused on micro-level aspects such as risk perception and technology acceptance, with limited attention to its connections with national identity and cultural sentiment. Adopting a nationalism perspective, this study employs computational social science methods to examine whether and how nationalistic expressions emerge in public discussions on the Chinese large language model DeepSeek on the social media platform Weibo. We developed a lexicon-based methodology for nationalism, structured around five dimensions: national pride, national revival, anti-foreign, techno-nationalism, and cultural nationalism. Leveraging large-scale text mining and the Analysis of Topic Model Networks (ANTMN), we identify two distinct discursive clusters named the Utility cluster and the Sociopolitical cluster, and further conducted a comparative analysis of how nationalism was discursively articulated within each cluster. The results show that discussions of DeepSeek prominently reflect nationalistic sentiment, with techno-nationalism emerging as the most salient dimension. Significant structural differences were observed between clusters in the ways nationalism is articulated. This study expands the theoretical scope of AI public opinion research, proposes a quantifiable framework for analyzing nationalism, and offers new empirical insights into the national symbolism and collective emotions embedded in contemporary AI technologies.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001643293300001</dcterms:source>
+        <bibo:doi>10.1016/j.techsoc.2025.103197</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15348"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15348"/>
+                <rdf:li rdf:nodeID="n15350"/>
+                <rdf:li rdf:nodeID="n15351"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15350"/>
+        <dcterms:creator rdf:nodeID="n15351"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 JUN</dcterms:date>
+                <bibo:volume>85</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TECHNOLOGY IN SOCIETY</dcterms:title>
+                        <bibo:issn>0160-791X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15348">
+       <foaf:givenName>Yuhang</foaf:givenName><foaf:surname>Li</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15350">
+       <foaf:givenName>Chunhao</foaf:givenName><foaf:surname>Ma</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15351">
+       <foaf:givenName>Lisai</foaf:givenName><foaf:surname>Yu</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15355">
+       <ctag:label>Social media</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/AUUJGBXE">
+        <res:resource rdf:resource="info:doi/10.1016/j.techfore.2023.122467"/>
+        <z:accessDate>2023-09-10</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Appeal of persuasion</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Appeals of persuasion</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15368"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Automated content analyse</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Automated content analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>automation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>buean</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Computing power</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15374"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Content analysis</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>CORPORATE SOCIAL-RESPONSIBILITY</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>data processing</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>FORMAL-STRUCTURE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15379"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>INSTITUTIONS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Is-enabled</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Legitimacy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Longitudinal analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>mass media</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Media framing</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>media role</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Medium framing</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>NEW-YORK-TIMES</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>organizational framework</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>ORGANIZATIONAL LEGITIMACY</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PRIVACY CONCERNS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PUBLIC-OPINION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>STRATEGIES</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Technological breakthroughs</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>technological development</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15396"/>
+        <ctag:tagged rdf:nodeID="n15274"/>
+        <ctag:tagged rdf:nodeID="n15397"/>
+        <ctag:tagged rdf:nodeID="n15398"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Ubiquitous computing</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1016/j.techfore.2023.122467">
+        <dcterms:title>Tracing the legitimacy of Artificial Intelligence: A longitudinal analysis of media discourse</dcterms:title>
+        <dcterms:abstract>Artificial Intelligence (AI) is one of the most relevant technologies of our time. During the last decade, AI has made major technological breakthroughs most recently in the space of generative AI. This development is enabled by an increase in computing power, a decrease in its price, and the emergence of ubiquitous computing, resulting in vast amounts of storable and processable data. However, the diffusion of AI depends on its legitimacy in society, whereby legitimacy is understood as the congruence between organizational activities and their cultural environment. This study aims at understanding the process whereby AI is being (de)legitimated across key industries and over time. To capture and trace the process of legitimation, we rely on media coverage as a form of societal discourse reflecting the legitimation process of AI. We find that the legitimation process gathers momentum in the mid-2010s and the legitimacy of AI increases over time. Furthermore, we identify four types of legitimacy discourse, which integrate sentiment, specific media frames, and appeals of persuasion. Uncovering the four types of legitimacy discourse, we aim at supporting organizations seeking to understand the legitimacy of specific AI applications and how these legitimacy judgments can shift.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001058549200001</dcterms:source>
+        <bibo:doi>10.1016/j.techfore.2023.122467</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15361"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15361"/>
+                <rdf:li rdf:nodeID="n15363"/>
+                <rdf:li rdf:nodeID="n15364"/>
+                <rdf:li rdf:nodeID="n15365"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15363"/>
+        <dcterms:creator rdf:nodeID="n15364"/>
+        <dcterms:creator rdf:nodeID="n15365"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2023 JUL</dcterms:date>
+                <bibo:volume>192</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TECHNOLOGICAL FORECASTING AND SOCIAL CHANGE</dcterms:title>
+                        <bibo:issn>0040-1625</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15361">
+        <foaf:givenName>Ekaterina</foaf:givenName>
+        <foaf:surname>Korneeva</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15363">
+        <foaf:givenName>Torsten Oliver</foaf:givenName>
+        <foaf:surname>Salge</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15364">
+       <foaf:givenName>Timm</foaf:givenName><foaf:surname>Teubner</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15365">
+       <foaf:givenName>David</foaf:givenName><foaf:surname>Antons</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15368">
+       <ctag:label>Artificial Intelligence</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15374">
+       <ctag:label>CONSTRUCTION</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15379">
+       <ctag:label>information and communication technology</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15396">
+       <ctag:label>TECHNOLOGY</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15397">
+       <ctag:label>Text mining</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15398">
+       <ctag:label>Text-mining</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/B59MBIM7">
+        <res:resource rdf:resource="info:doi/10.1002/sd.70691"/>
+        <z:accessDate>2026-02-05</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ADOPTION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ChatGPT adoption</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>EMERGING MARKETS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>EXPLORATION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>higher education</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>institutional theory</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PERCEPTION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PERFORMANCE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>social sustainability</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>sustainable development goals</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15422"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>TECHNOLOGY ENTREPRENEURSHIP</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>TOE framework</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1002/sd.70691">
+        <dcterms:title>ChatGPT in Higher Education and Sustainable Development Goals: A Comparative Study of Institutional Perspectives from Developing and Developed Economies</dcterms:title>
+        <dcterms:abstract>The integration of Artificial Intelligence (AI) technologies-specifically Chat Generative Pre-Trained Transformer (ChatGPT) represents an innovative potential across diverse organizational and managerial levels, including higher education. ChatGPT contributes towards achieving Sustainable Development Goals (SDGs) in several ways by enabling scalable, personalized learning and lowering barriers to equitable access to quality education. However, regardless of its promising capabilities, existing research discourse reveals a notable gap in investigating how differing institutional factors not only influence ChatGPT's adoption, but also how these factors shape progress towards key SDGs. By drawing on Institutional Theory and the Technology-Organization-Environment framework, the qualitative data were collected through 24 semi-structured faculty interviews across developing and developed countries. The data was analyzed using reflexive thematic analysis following Braun and Clarke's six-step approach. The findings reveal divergent adoption patterns shaped by distinct institutional factors, and these differences carry notable implications for achieving SDGs, particularly related to quality education (SDG-4), reducing inequalities (SDG-10), and institutional strength (SDG-16).</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001674030000001</dcterms:source>
+        <bibo:doi>10.1002/sd.70691</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15405"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15405"/>
+                <rdf:li rdf:nodeID="n15407"/>
+                <rdf:li rdf:nodeID="n15408"/>
+                <rdf:li rdf:nodeID="n15409"/>
+                <rdf:li rdf:nodeID="n15410"/>
+                <rdf:li rdf:nodeID="n15411"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15407"/>
+        <dcterms:creator rdf:nodeID="n15408"/>
+        <dcterms:creator rdf:nodeID="n15409"/>
+        <dcterms:creator rdf:nodeID="n15410"/>
+        <dcterms:creator rdf:nodeID="n15411"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 JAN 29</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>SUSTAINABLE DEVELOPMENT</dcterms:title>
+                        <bibo:issn>0968-0802</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15405">
+       <foaf:givenName>Sumaira</foaf:givenName><foaf:surname>Nazeer</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15407">
+        <foaf:givenName>Muhammad Saleem</foaf:givenName>
+        <foaf:surname>Sumbal</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15408">
+       <foaf:givenName>Naveed</foaf:givenName><foaf:surname>Yasin</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15409">
+       <foaf:givenName>Jawad</foaf:givenName><foaf:surname>Abbas</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15410">
+       <foaf:givenName>Armando</foaf:givenName><foaf:surname>Papa</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15411">
+       <foaf:givenName>Liu</foaf:givenName><foaf:surname>Gang</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15422">
+       <ctag:label>SYSTEMS</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/S9R3U3J8">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105014988590?origin=resultslist"/>
+        <z:accessDate>2025-10-08</z:accessDate>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI imaginaries</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>China</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>China-digital labour</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>digital labour</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>entrepreneurs</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>FUTURES</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>internet industry</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>MULTIPLE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15440"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>tech workers</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105014988590?origin=resultslist">
+        <dcterms:title>The New Epoch and Its Subversion: AI Imaginaries in China's Internet Industry</dcterms:title>
+        <dcterms:abstract>This article examines the generative artificial intelligence (AI) boom amid China's internet industry downturn through AI imaginaries produced by both Chinese inter-net entrepreneurs and workers. By analyzing entrepreneurs' public speeches, tech worker interviews, and online AI-related gossip, this article describes three conceptual tools for exploring these intersecting and competing imaginaries: AI manifestos articulated by entrepreneurs to legitimize technocentric visions, AI strategies developed by workers based on labour-oriented concerns, and AI satire contesting big tech's authority in shaping social imaginaries with subversive humour. China's internet industry is a unique stage on which multiple AI imaginaries play out, providing a lens for examining the power geometry at work in the formation of imaginaries. Contextualized in China's internet industry, this article contributes to the study of AI imaginaries by investigating how the technological visions of AI are continuously reworked, debated, and contested in the interaction between two conflicting, yet intertwined, social classes.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001584904700001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105014988590?origin=resultslist</bibo:uri>
+        <bibo:pages>137-159</bibo:pages>
+        <bibo:doi>10.1163/22142312-BJA10070</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15430"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15430"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 SEP</dcterms:date>
+                <bibo:volume>12</bibo:volume>
+                <bibo:issue>1-3</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>ASIASCAPE-DIGITAL ASIA</dcterms:title>
+                        <bibo:issn>2214-2304</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15430">
+       <foaf:givenName>Yi</foaf:givenName><foaf:surname>Yang</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15440">
+       <ctag:label>no access</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/IJX7ZDJY">
+        <res:resource rdf:resource="info:doi/10.1108/EMJB-08-2024-0217"/>
+        <z:accessDate>2026-02-04</z:accessDate>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ACCEPTANCE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15330"/>
+        <ctag:tagged rdf:nodeID="n15451"/>
+        <ctag:tagged rdf:nodeID="n15452"/>
+        <ctag:tagged rdf:nodeID="n15440"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Organizational change</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15396"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Technology adoption</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>UNIFIED THEORY</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1108/EMJB-08-2024-0217">
+        <dcterms:title>Adopting GenAI applications in the workplace: managerial implications and insights from ICT professionals</dcterms:title>
+        <dcterms:abstract>PurposeThis study explores how information and communication technology (ICT) professionals adopt and integrate generative artificial intelligence (GenAI) applications in organizational settings. It examines perceived benefits and challenges, the influence of social and organizational dynamics and the role of professional function in shaping adoption practices.Design/methodology/approachDrawing on the Unified Theory of Acceptance and Use of Technology (UTAUT), the study employs a qualitative-interpretive approach based on semi-structured interviews with 20 ICT professionals across diverse sectors. Inductive content analysis was used to identify thematic patterns and role-based distinction.FindingsThe results affirm UTAUT's core constructs: performance expectancy, effort expectancy, social influence and facilitating conditions, while introducing &quot;local filters&quot;: contextual mediators shaped by professional role, sectoral norms and organizational culture. These filters influence how GenAI is evaluated and adopted across occupational domains. While some organizations support strategic integration, others impose restrictions that lead to covert usage. The findings also highlight the dynamic nature of GenAI technologies and the need for flexible, role-sensitive integration strategies.Practical implicationsThis study provides actionable insights for business and organizational leaders on integrating Generative AI (GenAI) technologies. It highlights the importance of fostering user acceptance, providing targeted training, and cultivating a supportive organizational culture. These findings help businesses and organizations navigate GenAI adoption effectively, ensuring both operational efficiency and employee alignment with technological advancements.Originality/valueThe study extends UTAUT by incorporating role-based differentiation and contextual sensitivity, offering a more nuanced understanding of GenAI adoption. Practically, it highlights the need for clear institutional policies, robust AI literacy programs, and differentiated deployment models tailored to professional roles. By foregrounding the interplay between technological capabilities, professional identity, and institutional readiness, the research contributes to the evolving discourse on AI integration in the workplace.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001675363400001</dcterms:source>
+        <bibo:doi>10.1108/EMJB-08-2024-0217</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15447"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15447"/><rdf:li rdf:nodeID="n15449"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15449"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 FEB 3</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>EUROMED JOURNAL OF BUSINESS</dcterms:title>
+                        <bibo:issn>1450-2194</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15447">
+       <foaf:givenName>Gal</foaf:givenName><foaf:surname>Yavetz</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15449">
+       <foaf:givenName>Maayan</foaf:givenName><foaf:surname>Nakash</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15451">
+       <ctag:label>Digital transformation</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15452">
+       <ctag:label>Generative AI</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/TN6JVYPW">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105023971229?origin=resultslist"/>
+        <z:accessDate>2025-12-05</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15368"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>buena</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Cultural value</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Culture</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Economic interests</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Focusing event</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Focusing events</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>OPINION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Product launch</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Sense making</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15355"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Technical writing</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Technological change</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Tweets</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Uncertainty avoidance</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105023971229?origin=resultslist">
+        <dcterms:title>Winning and losing with Artificial Intelligence: What public discourse about ChatGPT tells us about how societies make sense of technological change</dcterms:title>
+        <dcterms:abstract>Public product launches in Artificial Intelligence can serve as focusing events for collective attention, surfacing how societies react to technological change. Social media provide a window into the sensemaking around these events, surfacing hopes and fears and showing who chooses to engage in the discourse and when. We demonstrate that public sensemaking about AI is shaped by economic interests and cultural values of those involved. We analyze 3.8 million tweets posted by 1.6 million users across 117 countries in response to the public launch of ChatGPT in 2022. Our analysis shows how economic self-interest, proxied by occupational skill types in writing, programming, and mathematics, and national cultural orientations, as measured by Hofstede's individualism, uncertainty avoidance, and power distance dimensions, shape who speaks, when they speak, and their stance toward ChatGPT. Roles requiring more technical skills, such as programming and mathematics, tend to engage earlier and express more positive stances, whereas writing-centric occupations join later with greater skepticism. At the cultural level, individualism predicts both earlier engagement and a more negative stance, and uncertainty avoidance reduces the prevalence of positive stances but does not delay when users first engage with ChatGPT. Aggregate sentiment trends mask the dynamics observed in our study. The shift toward a more critical stance regarding ChatGPT over time stems primarily from the entry of more skeptical voices rather than a change of heart among early adopters. Our findings underscore the importance of both the occupational background and cultural context in understanding public reactions to AI.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001627909900002</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105023971229?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1016/j.tele.2025.102344</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15461"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15461"/>
+                <rdf:li rdf:nodeID="n15463"/>
+                <rdf:li rdf:nodeID="n15464"/>
+                <rdf:li rdf:nodeID="n15465"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15463"/>
+        <dcterms:creator rdf:nodeID="n15464"/>
+        <dcterms:creator rdf:nodeID="n15465"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 DEC</dcterms:date>
+                <bibo:volume>103</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TELEMATICS AND INFORMATICS</dcterms:title>
+                        <bibo:issn>0736-5853</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15461">
+        <foaf:givenName>Adrian</foaf:givenName>
+        <foaf:surname>Rauchfleisch</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15463">
+        <foaf:givenName>Joshua Philip</foaf:givenName>
+        <foaf:surname>Suarez</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15464">
+        <foaf:givenName>Nikka Marie</foaf:givenName>
+        <foaf:surname>Sales</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15465">
+        <foaf:givenName>Andreas</foaf:givenName>
+        <foaf:surname>Jungherr</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/APD5VMH8">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105021419669?origin=resultslist"/>
+        <z:accessDate>2025-11-16</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>COMMUNICATION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Epistemic network analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Family resemblance approach</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>HELP</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Nature of science</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>SAY</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15318"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>VIEWS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105021419669?origin=resultslist">
+        <dcterms:title>How Scientists' Narratives on AI Signal a New Era for Science Education</dcterms:title>
+        <dcterms:abstract>Artificial intelligence (AI) has become a central topic in scientific and public discourse, raising important questions about its impact on science, society, and education. The paper reports an empirical study on 151 scientist commentaries published from 2021 to 2024 in the top scientific outlets of Nature and Science to examine evolving trends in AI-related communication in science. Using epistemic network analysis, we explored how scientists' narratives frame the nature of science (NOS), a central area of science education research since at least the 1960s. The current impact of AI on science needs to be understood in order to ensure that contemporary depictions of NOS in science education are consistent with the fast-changing landscape of scientific research. Findings show that expert commentaries address multiple dimensions of NOS, with scientific practices as the central concept. Surrounding these practices, scientific and social values emerge as key considerations for utilising AI as a tool for scientific research and social contributions. While epistemic aspects of NOS remain a focus, the findings suggest that the launch of ChatGPT in late 2022 shifted attention toward social-institutional dimensions, emphasising more the social and political structures that underpin NOS. These trends highlight the evolving relationship between epistemic and societal aspects of AI, reflecting broader debates on ethics, governance, and applications. Expert commentaries serve as valuable resources for aligning science education with contemporary accounts of scientific research, and as such they signal a new era for science education in the age of AI where the social and institutional aspects of science play a major role. The implications for science education are discussed highlighting how socially embedded NOS can potentially prepare future scientists and citizens to critically engage with AI and other emerging technologies.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001611660600001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105021419669?origin=resultslist</bibo:uri>
+        <bibo:pages>987-1008</bibo:pages>
+        <bibo:doi>10.1007/s11165-025-10307-4</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15484"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15484"/><rdf:li rdf:nodeID="n15486"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15486"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 NOV 12</dcterms:date>
+                <bibo:volume>56</bibo:volume>
+                <bibo:issue>4</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>RESEARCH IN SCIENCE EDUCATION</dcterms:title>
+                        <bibo:issn>0157-244X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15484">
+       <foaf:givenName>Ho-Yin</foaf:givenName><foaf:surname>Chan</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15486">
+       <foaf:givenName>Sibel</foaf:givenName><foaf:surname>Erduran</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/B4XD7PDH">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105020648564?origin=resultslist"/>
+        <z:accessDate>2025-12-10</z:accessDate>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>accelerationism</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI Alignment</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15368"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>BIAS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>educational technology</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15506"/>
+        <ctag:tagged rdf:nodeID="n15507"/>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>teaching autonomy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105020648564?origin=resultslist">
+        <dcterms:title>Accelerationism, AI Safety, and Education: Technocapitalist Discourses on AI Alignment and their Educational Implications</dcterms:title>
+        <dcterms:abstract>The rapid advancement of artificial intelligence (AI) in education is driven by accelerationist and technocapitalist narratives that portray its deployment as inevitable and inherently beneficial, while sidelining critical reflection and reducing ethical concerns to performative gestures. This article crit-ically examines these dominant discourses and their impact on the ongoing debates on AI alignment and AI safety in educational contexts, analyzing the power asymmetry between the corporate sector and the educational community, as well as its implications for teaching and learning. The analysis argues that the notion of AI alignment is being co-opted by corporate interests, reframing it as mere risk management and ignoring the extractivist logic of data appropriation, the profit-driven moti-vations of tech industries, and the algorithmic capture of the educational process. This corporate dominance reshapes pedagogical practices according to market logics, undermining teacher autonomy and students' cognitive development, with emerging risks of cognitive offloading, diminished critical thinking, and reduced creativity. The presumed neutrality of generative models is called into question, and it is cautioned that teachers' agency is increasingly threatened by insufficient training, reduced control over educational processes, and the opacity of AI systems, factors that contribute to their deprofessionalization and subordination to algorithmic logics. All of this unfolds within a broader context of an escalating epistemic crisis in the production and rigor of scientific knowledge, increasingly vulnerable to algorithmic bias and fabricated information. In light of these dynamics, the article calls for a &quot;pedagogical alignment&quot; of AI that subordinates technological development to the principles of social justice, critical autonomy, and educational sovereignty, emphasizing the active role of institutions and educational communities as a strategy of resistance against the accelerationist impulse.</dcterms:abstract>
+        <dcterms:language>Spanish</dcterms:language>
+        <bibo:shortTitle>Aceleracionismo, Seguridad de la IA y Educación: Los Discursos Tecnocapitalistas sobre Alineamiento de la IA y sus Implicaciones Educativas</bibo:shortTitle>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001626339100018</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105020648564?origin=resultslist</bibo:uri>
+        <bibo:pages>354-379</bibo:pages>
+        <bibo:doi>10.5944/reec.48.2025.45369</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15499"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15499"/><rdf:li rdf:nodeID="n15501"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15501"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 OCT</dcterms:date>
+                <bibo:volume>48</bibo:volume>
+                <bibo:issue>48</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>REVISTA ESPANOLA DE EDUCACION COMPARADA</dcterms:title>
+                        <bibo:issn>1137-8654</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15499">
+        <foaf:givenName>Santiago Fano</foaf:givenName>
+        <foaf:surname>Mendez</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15501">
+        <foaf:givenName>M. Aquilina Fueyo</foaf:givenName>
+        <foaf:surname>Gutierrez</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15506">
+       <ctag:label>ethics</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15507">
+       <ctag:label>FAIRNESS</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/TJV6PUDS">
+        <res:resource rdf:resource="info:doi/10.1177/20563051241290845"/>
+        <z:accessDate>2024-11-09</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15520"/>
+        <ctag:tagged rdf:nodeID="n15330"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>comparative privacy</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>discourse analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15523"/>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>MOVEMENT</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15525"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ORGANIZATIONS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15527"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>semantic network analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>THEMATIC ANALYSIS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>TWITTER</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1177/20563051241290845">
+        <dcterms:title>AI Privacy in Context: A Comparative Study of Public and Institutional Discourse on Conversational AI Privacy in the US and Chinese Social Media</dcterms:title>
+        <dcterms:abstract>The proliferation of conversational artificial intelligence (AI) systems, such as chatbots, has sparked widespread privacy concerns. Previous research suggests that privacy perceptions and practices vary across sociocultural contexts. This study examines public and institutional discourses on conversational AI privacy in the United States and China. Semantic network and discourse analyses of privacy-related discussions on Twitter and Weibo reveal divergent patterns. On Twitter, public discourse emphasizes privacy risks and concerns and advocates for systemic changes, while institutional discourse promotes individualistic approaches to privacy protection. Conversely, on Weibo, public discourse is less focused on privacy risks and more on the positive impacts of AI, aligning closely with institutional narratives. These variations are intertwined with the cultural, political, economic, and regulatory contexts of the two countries. Our study underscores the importance of multi-level analysis in comparative privacy research to provide a holistic view of privacy in various contexts.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001345108700001</dcterms:source>
+        <bibo:doi>10.1177/20563051241290845</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15514"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15514"/>
+                <rdf:li rdf:nodeID="n15516"/>
+                <rdf:li rdf:nodeID="n15517"/>
+                <rdf:li rdf:nodeID="n15518"/>
+                <rdf:li rdf:nodeID="n15519"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15516"/>
+        <dcterms:creator rdf:nodeID="n15517"/>
+        <dcterms:creator rdf:nodeID="n15518"/>
+        <dcterms:creator rdf:nodeID="n15519"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2024 OCT</dcterms:date>
+                <bibo:volume>10</bibo:volume>
+                <bibo:issue>4</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>SOCIAL MEDIA + SOCIETY</dcterms:title>
+                        <bibo:issn>2056-3051</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15514">
+       <foaf:givenName>Renwen</foaf:givenName><foaf:surname>Zhang</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15516">
+       <foaf:givenName>Han</foaf:givenName><foaf:surname>Li</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15517">
+       <foaf:givenName>Anfan</foaf:givenName><foaf:surname>Chen</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15518">
+       <foaf:givenName>Zihan</foaf:givenName><foaf:surname>Liu</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15519">
+       <foaf:givenName>Yi-Chieh</foaf:givenName><foaf:surname>Lee</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15520">
+       <ctag:label>AI ethics</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15523">
+       <ctag:label>generative AI</ctag:label>
+    </ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n15525"><ctag:label>NEWS</ctag:label></ctag:UserTag>
+   <ctag:UserTag rdf:nodeID="n15527"><ctag:label>POWER</ctag:label></ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/G6KJVY2Y">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/85217943387?origin=resultslist"/>
+        <z:accessDate>2025-03-01</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI ethic</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15520"/>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Condition</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15269"/>
+        <ctag:tagged rdf:nodeID="n15506"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Generative adversarial networks</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15452"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Institutionally grounded ethic</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Institutionally grounded ethics</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>qualitative analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Qualitative approach</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Research ethics</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>research work</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Scientific researches</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Semi structured interviews</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social science research</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Technical functions</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15553"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/85217943387?origin=resultslist">
+        <dcterms:title>The ethics of generative AI in social science research: A qualitative approach for institutionally grounded AI research ethics</dcterms:title>
+        <dcterms:abstract>Despite growing attention to the ethics of Generative AI, there has been little discussion about how research ethics should be updated for social science research practice. This paper fills this gap at the intersection of AI ethics and social science research ethics. Based on 17 semi-structured interviews, we present three narratives about generative AI and research ethics: 1) the equalizer narrative, 2) the meritocracy narrative, and 3) the community narrative. We argue that the ethics of AI-assisted social-scientific research cannot be reduced to universal checklists, and institutionally grounded research ethics principles are necessary. In all of the narratives, the technical functions of Generative AI were merely necessary conditions of unethical practices, while ethical dilemmas started to arise when such functions were situated in the institutional arrangements of academia. Our findings suggest that the ethics of AI-assisted research should encompass not only specific ethical rules concerning AI functionalities but also incorporate community engagement, educational imperatives, institutional governance, and the societal impact of such technologies to organize &quot;ethics-in-practice.&quot; This will require democratic deliberations to address the complex, emergent interactions between AI systems and societal structures.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001428860500001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/85217943387?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1016/j.techsoc.2025.102836</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15536"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15536"/>
+                <rdf:li rdf:nodeID="n15538"/>
+                <rdf:li rdf:nodeID="n15539"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15538"/>
+        <dcterms:creator rdf:nodeID="n15539"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 JUN</dcterms:date>
+                <bibo:volume>81</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TECHNOLOGY IN SOCIETY</dcterms:title>
+                        <bibo:issn>0160-791X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15536">
+       <foaf:givenName>June</foaf:givenName><foaf:surname>Jeon</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15538">
+       <foaf:givenName>Lanu</foaf:givenName><foaf:surname>Kim</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15539">
+       <foaf:givenName>Jaehyuk</foaf:givenName><foaf:surname>Park</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15553">
+       <ctag:label>theoretical study</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/7ZR6M5MB">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105016679829?origin=resultslist"/>
+        <z:accessDate>2025-09-30</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Chatbots</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Computation theory</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Data mining</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15567"/>
+        <ctag:tagged rdf:nodeID="n15379"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>KNOWLEDGE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Language model</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Large-language-model</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Large-language-models</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Model-based OPC</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Online systems</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15295"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Representation theory</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>service provision</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>social behavior</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15577"/>
+        <ctag:tagged rdf:nodeID="n15355"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>social network</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15579"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social representation theory</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social representations</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>STRUCTURAL-ANALYSIS</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15396"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Technology acceptance</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15274"/>
+        <ctag:tagged rdf:nodeID="n15398"/>
+        <ctag:tagged rdf:nodeID="n15553"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105016679829?origin=resultslist">
+        <dcterms:title>Discursively negotiating AI: A social representation theory approach to LLM-based chatbots</dcterms:title>
+        <dcterms:abstract>To date, users have not merely interacted with large language model (LLM)-based chatbots. Notably, they collectively discussed about them, flooding the online information ecosystem with a sheer volume of social media posts about LLM-based chatbots. Despite research on users' reception of this equivocal technology is on the rise, it is mainly rooted in positivist and functionalist paradigms, leaving a finer-grained understanding of how early adopters collectively make sense of such novel and unfamiliar technology in dedicated online environments elusive. Drawing upon Social Representation Theory, this study employs a computationally grounded analysis of user-generated content to investigate how the social representations of LLM-based chatbots formed in online communities. Findings reveal that users, through different discursive and emotional anchoring and objectification mechanisms, represent the LLM-based chatbot as a &quot;creative partner&quot;, a &quot;multistable artifact&quot;, a &quot;connective hackaton&quot;, and a &quot;technology of power&quot;. This work contributes to the emerging literature about LLM-based chatbots acceptance by unveiling how users discursively make sense of such unfamiliar social objects, and how they renegotiate the agentic roles of both actants involved in human-chatbot interactions. It showcases an original text-mining protocol to study social representations based on social media data; and it offers managerial implications to AI service providers and policy makers.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001578143800001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105016679829?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1016/j.techfore.2025.124352</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15559"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15559"/>
+                <rdf:li rdf:nodeID="n15561"/>
+                <rdf:li rdf:nodeID="n15562"/>
+                <rdf:li rdf:nodeID="n15563"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15561"/>
+        <dcterms:creator rdf:nodeID="n15562"/>
+        <dcterms:creator rdf:nodeID="n15563"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 DEC</dcterms:date>
+                <bibo:volume>221</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>TECHNOLOGICAL FORECASTING AND SOCIAL CHANGE</dcterms:title>
+                        <bibo:issn>0040-1625</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15559">
+        <foaf:givenName>Federico</foaf:givenName>
+        <foaf:surname>Mangio</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15561">
+        <foaf:givenName>Giuseppe</foaf:givenName>
+        <foaf:surname>Pedeliento</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15562">
+        <foaf:givenName>Philipp</foaf:givenName>
+        <foaf:surname>Wassler</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15563">
+       <foaf:givenName>Nigel</foaf:givenName><foaf:surname>Williams</foaf:surname>
+    </foaf:Person>
+    <ctag:UserTag rdf:nodeID="n15567">
+       <ctag:label>DISCOURSE</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15577">
+       <ctag:label>social media</ctag:label>
+    </ctag:UserTag>
+    <ctag:UserTag rdf:nodeID="n15579">
+       <ctag:label>Social networking (online)</ctag:label>
+    </ctag:UserTag>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/G8ZG9SAQ">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105028771083?origin=resultslist"/>
+        <z:accessDate>2026-02-01</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>creative industries</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Creative industries</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15267"/>
+        <ctag:tagged rdf:nodeID="n15451"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Ethical aspects</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ethical concerns</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Ethical concerns</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15523"/>
+        <ctag:tagged rdf:nodeID="n15452"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Human computer interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>human-AI interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>human–AI interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Human–AI interaction</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Midjourney</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>public perception</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Public perception</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Reddit</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>social media analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social media analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15579"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>text mining</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15397"/>
+        <ctag:tagged rdf:nodeID="n15398"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105028771083?origin=resultslist">
+        <dcterms:title>Public Perceptions of Generative AI in Creative Industries: A Reddit-Based Text Mining Study</dcterms:title>
+        <dcterms:abstract>The integration of generative AI into creative industries is reshaping how content is produced, evaluated, and distributed. While recent advancements offer new opportunities for automation and innovation, they also raise questions about authorship, authenticity, and professional identity. This study examines public discourse on generative AI in creative domains through a text-mining analysis of nearly 4000 Reddit posts and comments. Drawing on six relevant subreddits from 2022 to 2025, the research investigates the structure of user engagement, interaction dynamics, and language patterns. It identifies dominant terms and phrases related to AI creativity, explores thematic clusters, and compares discussion styles across key tools such as Midjourney, ChatGPT, Stable Diffusion, and DALL&lt;middle dot&gt;E. Additionally, it provides a sentiment overview based on automated classification and narrative interpretation. The findings show that Reddit users engage with generative AI not only as a set of technical tools but as a source of cultural, ethical, and creative negotiation. This study contributes to a deeper understanding of how digital transformation in creative industries is shaped by public perception, platform discourse, and evolving community norms.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001671212400001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105028771083?origin=resultslist</bibo:uri>
+        <bibo:doi>10.3390/systems14010116</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15589"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15589"/>
+                <rdf:li rdf:nodeID="n15591"/>
+                <rdf:li rdf:nodeID="n15592"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15591"/>
+        <dcterms:creator rdf:nodeID="n15592"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 JAN 22</dcterms:date>
+                <bibo:volume>14</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>SYSTEMS</dcterms:title>
+                        <bibo:issn>2079-8954</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15589">
+       <foaf:givenName>Mitja</foaf:givenName><foaf:surname>Bervar</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15591">
+        <foaf:givenName>Mirjana</foaf:givenName>
+        <foaf:surname>Pejic Bach</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15592">
+       <foaf:givenName>Tine</foaf:givenName><foaf:surname>Bertoncel</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/SXK7ZKP5">
+        <res:resource rdf:resource="info:doi/10.1080/17512786.2025.2487534"/>
+        <z:accessDate>2025-04-25</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>authority</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>emotions</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15506"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>journalism</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>responsibility</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Switzerland</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>TRANSPARENCY</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1080/17512786.2025.2487534">
+        <dcterms:title>&quot;Journalism Will Always Need Journalists.&quot; The Perceived Impact of AI on Journalism Authority in Switzerland</dcterms:title>
+        <dcterms:abstract>The increasing adoption of generative AI in news media presents new challenges to journalism, particularly during an era marked by disinformation, audience disaffection, and mistrust towards news media and journalists. The proliferation of voices in news discourse, especially with the rise of social media platforms, has further questioned journalism's authority, which is defined as the socially constructed right to be listened to [Carlson, 2017. Journalistic authority: Legitimating news in the digital era. Columbia University Press]. This paper examines the integration of AI in Swiss news media through focus groups and semi-structured interviews with 16 media professionals from various newsrooms across the country. The research aims to understand journalists' perceptions of AI's impact on journalism's authority and to identify strategies for ensuring the responsible use of AI without undermining this authority. Findings indicate that a pluralistic governance approach, emphasizing guidelines and human oversight, is crucial for the responsible implementation of AI in the editorial process. Additionally, maintaining emotional agency in news gathering and storytelling is identified as a key strategy for journalists to reaffirm their authority amidst the growing presence of AI in newsrooms.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001470770700001</dcterms:source>
+        <bibo:pages>2266-2284</bibo:pages>
+        <bibo:doi>10.1080/17512786.2025.2487534</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15614"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15614"/><rdf:li rdf:nodeID="n15616"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15616"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 OCT 3</dcterms:date>
+                <bibo:volume>19</bibo:volume>
+                <bibo:issue>10</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>JOURNALISM PRACTICE</dcterms:title>
+                        <bibo:issn>1751-2786</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15614">
+       <foaf:givenName>Laura</foaf:givenName><foaf:surname>Amigo</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15616">
+       <foaf:givenName>Colin</foaf:givenName><foaf:surname>Porlezza</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/DMEGMAIC">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105019184075?origin=resultslist"/>
+        <z:accessDate>2025-10-22</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15520"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>algorithmic bias</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>counterpublics</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>discourse hijacking</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged rdf:nodeID="n15577"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105019184075?origin=resultslist">
+        <dcterms:title>Hijacking algorithmic bias: analyzing the political discourse around ChatGPT on social media</dcterms:title>
+        <dcterms:abstract>Following the introduction of ChatGPT 3.5, the first widely available general-purpose large language model, users were able to experiment and interact with this new AI technology at scale for the first time. This study investigates the appropriation of the discourse on algorithmic bias by conservative users with respect to ChatGPT, particularly on the social media platform X (formerly Twitter), during the initial months following ChatGPT's public release (February-June 2023). Through a mixed-method analysis of user-generated 'experiments' with ChatGPT and a digital ethnography of X discourse, we explore how conservative users have repurposed the concept of 'algorithmic bias', originally grounded in liberal values, to advance their ideological agendas. This phenomenon, which we analyze as a form of 'discourse hijacking', reveals a critical divergence in how liberal and conservative critiques engage with the notion of power. While liberal critiques are embedded in a critical theory framework that emphasizes structural inequalities and systemic power imbalances, conservative critiques often disregard these dimensions and instead focus on perceived biases against hegemonic groups. Our findings reveal distinct differences between the liberal and conservative critiques of ChatGPT, not only in content but also in the strategies employed, with a mixture of thematic strategies (such as adopting a mocking or playful tone) and coordinated social media actions. These findings underscore the complex relationship between political orientation and public discourse on emerging technologies.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001595556800001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105019184075?origin=resultslist</bibo:uri>
+        <bibo:pages>1171-1196</bibo:pages>
+        <bibo:doi>10.1080/1369118X.2025.2561046</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15628"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15628"/><rdf:li rdf:nodeID="n15630"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15630"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 MAR 12</dcterms:date>
+                <bibo:volume>29</bibo:volume>
+                <bibo:issue>4</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>INFORMATION COMMUNICATION &amp; SOCIETY</dcterms:title>
+                        <bibo:issn>1369-118X</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15628">
+       <foaf:givenName>Maayan</foaf:givenName><foaf:surname>Cohen</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15630">
+       <foaf:givenName>Eran</foaf:givenName><foaf:surname>Toch</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/9YPLXSDQ">
+        <res:resource rdf:resource="info:doi/10.1177/09579265251344630"/>
+        <z:accessDate>2025-07-08</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Analogies</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15368"/>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged rdf:nodeID="n15374"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Critical Discourse Analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>CULTURE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15567"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>DISCURSIVE LEGITIMATION</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>legitimation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>MACHINE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>media</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15525"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>PERSPECTIVE</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15527"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>rq2</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>SOCIAL-PROBLEMS</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15422"/>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1177/09579265251344630">
+        <dcterms:title>'More profound than fire or electricity': The role of analogies in legitimizing ChatGPT's revolutionary nature</dcterms:title>
+        <dcterms:abstract>Recent works in sociology have addressed the social embeddedness of AI artifacts and their impact on social and cultural life. However, media discourse has remained an invisible backdrop in relevant analyses. Little is known about how AI technologies are collectively interpreted as revolutionary or how public policy interacts with the sociotechnical imaginaries produced and sustained in mass-media representations. Merging frameworks from Critical Discourse Analysis and Cultural Sociology, this study employs a discourse analysis approach focused on analogies to elucidate the construction of ChatGPT's revolutionary nature in the United States' media discourse. It posits that sociotechnical systems' qualities should not be conceived merely as ontic and independent of their linguistically mediated representations. Although customarily linked to legitimation through moral evaluation in the literature of discourse studies, this study demonstrates that analogical comparisons in the public arena encompass multiple strategies that legitimize ChatGPT's sociocultural significance, thereby influencing the trajectory of institutional action.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001521943300001</dcterms:source>
+        <bibo:pages>315-336</bibo:pages>
+        <bibo:doi>10.1177/09579265251344630</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15639"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15639"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 MAR</dcterms:date>
+                <bibo:volume>37</bibo:volume>
+                <bibo:issue>2</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>DISCOURSE &amp; SOCIETY</dcterms:title>
+                        <bibo:issn>0957-9265</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15639">
+        <foaf:givenName>Evangelos</foaf:givenName>
+        <foaf:surname>Vaiannis</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/8P96QLAE">
+        <res:resource rdf:resource="info:doi/10.1080/21670811.2025.2557994"/>
+        <z:accessDate>2025-09-25</z:accessDate>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15306"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>emerging technologies</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15523"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>hype</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>institutional change</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>journalism studies</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>sociology of expectations</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1080/21670811.2025.2557994">
+        <dcterms:title>Technological Hype and AI in Journalism: Five Functions and Why They Matter</dcterms:title>
+        <dcterms:abstract>Technological hype-such as that surrounding AI at the moment-can seem like just a fad, yet it powerfully organizes attention, resources, and meaning in and around journalism. We argue for taking hype more seriously as an object of inquiry because it represents something more than mere ephemeral excitement or superficial puffery: It offers a lens through which to explore the social, cultural, and institutional dynamics at work during crucial moments of technological change and anxiety. We introduce a two-by-two matrix that explores the nature of hype's effects (symbolic vs. material) with their site (internal to journalism vs. external to wider publics). This framework yields five functions of technological hype for journalism: attentional (how strategic capital is gained by adopting or resisting hype), orientational (how organizations set priorities and allocate scarce resources), signaling (how news media frame technologies and present themselves as innovative), mobilizing (how hype galvanizes partnerships, policies, and collective action beyond the newsroom), and reflexive (how journalists reconsider roles, values, and identities in relation to hype). Taken together, these functions clarify how hype channels power, legitimizes investments, shapes public narratives, and provokes professional self-reflection amid the present fascination with AI as &quot;the next big thing.&quot;</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001573360400001</dcterms:source>
+        <bibo:doi>10.1080/21670811.2025.2557994</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15656"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15656"/>
+                <rdf:li rdf:nodeID="n15658"/>
+                <rdf:li rdf:nodeID="n15659"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15658"/>
+        <dcterms:creator rdf:nodeID="n15659"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 SEP 6</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>DIGITAL JOURNALISM</dcterms:title>
+                        <bibo:issn>2167-0811</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15656">
+       <foaf:givenName>Seth C.</foaf:givenName><foaf:surname>Lewis</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15658">
+       <foaf:givenName>Rodrigo</foaf:givenName><foaf:surname>Zamith</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15659">
+        <foaf:givenName>Jon Benedik A.</foaf:givenName>
+        <foaf:surname>Bunquin</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/KSPX5SHN">
+        <res:resource rdf:resource="info:doi/10.1080/07380569.2023.2244941"/>
+        <z:accessDate>2024-03-02</z:accessDate>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>artificial intelligence in education</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Artificial intelligence in education</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>critical discursive psychology</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Critical discursive psychology</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Economic and social effects</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Educational context</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Empirical investigation</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>empirical media analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Empirical medium analyse</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Imaginaries</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Media analysis</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>News media</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15440"/>
+        <ctag:tagged rdf:nodeID="n15527"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Sociotechnical</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1080/07380569.2023.2244941">
+        <dcterms:title>App-Hazard Disruption: An Empirical Investigation of Media Discourses on ChatGPT in Educational Contexts</dcterms:title>
+        <dcterms:abstract>Our paper traces the dominant social imaginaries of ChatGPT in educational contexts as these present in news media discourses. While media plays a central role in shaping the sociotechnical imaginaries we share on specific topics, media texts have thus far been used as the basis for such analysis only in limited instances. To remedy this gap, we apply a critical discursive psychology approach to a sample (N = 143) of news stories and opinion pieces published about ChatGPT in educational contexts in December 2022 and January 2023. Our analysis shows that socially irresponsible technology release tends to operate with relative impunity and lack of regard for social consequences entailed by such technology introduction. The educational sector reported finding itself struggling to address the implications from ChatGPT, in particular whether the central issue pertains to the 'product' of such technologies or the face-the-facts necessity of incorporating ChatGPT into educational processes.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001167998100001</dcterms:source>
+        <bibo:pages>334-355</bibo:pages>
+        <bibo:doi>10.1080/07380569.2023.2244941</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15671"/>
+        <bibo:authorList>
+            <rdf:Seq>
+               <rdf:li rdf:nodeID="n15671"/><rdf:li rdf:nodeID="n15673"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15673"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2023 AUG 3</dcterms:date>
+                <bibo:volume>40</bibo:volume>
+                <bibo:issue>4</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>COMPUTERS IN THE SCHOOLS</dcterms:title>
+                        <bibo:issn>0738-0569</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15671">
+        <foaf:givenName>Kristjan</foaf:givenName>
+        <foaf:surname>Kikerpill</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15673">
+       <foaf:givenName>Andra</foaf:givenName><foaf:surname>Siibak</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/IBW7FW2F">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105019674238?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Africa</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15269"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>encoding/decoding</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>global</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>high/low-resource languages</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Stuart Hall</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105019674238?origin=resultslist">
+        <dcterms:title>Encoding/decoding in artificial intelligence: Global AI and local languages</dcterms:title>
+        <dcterms:abstract>Amid artificial intelligence rapidly transforming our social life, this article uses Stuart Hall’s encoding/decoding model to critically assess the design and use of AI-based language technology for developing a more inclusive and fair global AI system. Generative AI predominantly trained on data in high-resource languages like English encodes and reinforces dominant ideologies as a preferred reading of the global society. In sub-Saharan Africa, the post-colonial linguistic politics and oral traditions contribute to indigenous African languages, despite being spoken by millions, as being low-resourced, which in turn exacerbates the marginalization of African linguistic and epistemic systems in the AI age. In addition to efforts to facilitate inclusive encoding using datasets featuring local contributions, another way forward is to emphasize user agency in critical decoding of meaning structures embedded in global AI and in the use of technology, allowing for the possibility of negotiated or oppositional positions that resist the dominant. © The Author(s) 2025</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <z:repository>Scopus</z:repository>
+        <dcterms:source>WOS:001537309000001</dcterms:source>
+        <bibo:uri>https://www.scopus.com/pages/publications/105019674238?origin=resultslist</bibo:uri>
+        <bibo:pages>1691-1701</bibo:pages>
+        <bibo:doi>10.1177/01634437251360381</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15692"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15692"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>47</bibo:volume>
+                <bibo:issue>8</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>Media, Culture and Society</dcterms:title>
+                        <bibo:issn>0163-4437</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15692">
+       <foaf:givenName>F.</foaf:givenName><foaf:surname>Yin</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/VIJADHM7">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/85185390562?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>algorithm</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>anonymization</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15368"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+                <ctag:label>bidirectional encoder representations from transformer</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>clinical article</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>coding</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>computer security</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>data integrity</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>data privacy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>data protection</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>data quality</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>diagnostic accuracy</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>doctor patient relationship</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>documentation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Documentation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>e-mail</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Electric Power Supplies</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>employment</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>empowerment</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>ethical dilemma</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15506"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>evidence based practice</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>female</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>general pretrained transformer</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Generative Artificial Intelligence</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health care</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>health care personnel</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>health care system</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health disparity</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health insurance</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>health practitioner</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>health survey</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Healthcare</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>human</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Humans</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>information processing</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>information security</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>information storage</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>interpersonal communication</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>knowledge</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>language</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Language</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>large language model</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Large Language Model</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>male</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>medical documentation</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>medical profession</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>misinformation</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>natural language processing</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>patient autonomy</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>patient care</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>patient coding</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>patient empowerment</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>patient harm</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>patient right</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Physician-Patient Relations</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>power supply</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>questionnaire</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>radiation oncology</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Review</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15577"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>social status</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>thematic analysis</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>total quality management</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Transformer Models</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>treatment outcome</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/85185390562?origin=resultslist">
+        <dcterms:title>Transformer Models in Healthcare: A Survey and Thematic Analysis of Potentials, Shortcomings and Risks</dcterms:title>
+        <dcterms:abstract>Large Language Models (LLMs) such as General Pretrained Transformer (GPT) and Bidirectional Encoder Representations from Transformers (BERT), which use transformer model architectures, have significantly advanced artificial intelligence and natural language processing. Recognized for their ability to capture associative relationships between words based on shared context, these models are poised to transform healthcare by improving diagnostic accuracy, tailoring treatment plans, and predicting patient outcomes. However, there are multiple risks and potentially unintended consequences associated with their use in healthcare applications. This study, conducted with 28 participants using a qualitative approach, explores the benefits, shortcomings, and risks of using transformer models in healthcare. It analyses responses to seven open-ended questions using a simplified thematic analysis. Our research reveals seven benefits, including improved operational efficiency, optimized processes and refined clinical documentation. Despite these benefits, there are significant concerns about the introduction of bias, auditability issues and privacy risks. Challenges include the need for specialized expertise, the emergence of ethical dilemmas and the potential reduction in the human element of patient care. For the medical profession, risks include the impact on employment, changes in the patient-doctor dynamic, and the need for extensive training in both system operation and data interpretation. © The Author(s) 2024.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/85185390562?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1007/s10916-024-02043-5</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15704"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15704"/>
+                <rdf:li rdf:nodeID="n15706"/>
+                <rdf:li rdf:nodeID="n15707"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15706"/>
+        <dcterms:creator rdf:nodeID="n15707"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2024</dcterms:date>
+                <bibo:volume>48</bibo:volume>
+                <bibo:issue>1</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                       <dcterms:title>Journal of Medical Systems</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15704">
+       <foaf:givenName>K.</foaf:givenName><foaf:surname>Denecke</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15706">
+       <foaf:givenName>R.</foaf:givenName><foaf:surname>May</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15707">
+        <foaf:givenName>O.</foaf:givenName>
+        <foaf:surname>Rivera-Romero</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/P8INKM85">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105037587674?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>AI representations</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Chinese society</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Critical metaphor analysis</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Online news articles</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105037587674?origin=resultslist">
+        <dcterms:title>Metaphors in Chinese online news: How is AI represented</dcterms:title>
+        <dcterms:abstract>In recent years, the emergence of generative AI models like ChatGPT has sparked renewed discussions about AI in online news articles. However, how AI is represented through metaphorical expressions in Chinese online news, and what socio-cultural factors shape these representations, remain underexamined. Thus, this study conducts a critical metaphor analysis of these articles to investigate these issues. For this study, a corpus, composed of 105 AI-themed online news articles from Mainland China, is established and analyzed through both quantitative and qualitative methods. Four primary metaphors are identified: AI IS HUMAN, AI IS JOURNEY, AI IS NATURAL FORCE, and AI IS REVOLUTION, comprising 367 metaphorical types and 1332 tokens. These four metaphors collectively portray a multifaceted image of AI: as an omnipotent assistant for humans, an entity with rapid growth and vast future potential, and a transformative force capable of reshaping societal structures. The analysis further reveals that these metaphorical choices are deeply embedded in socio-cultural contexts, including Chinese philosophical traditions and political ideologies. This study contributes to the extension and refinement of conceptual metaphor theory, while also fostering critical media literacy by demonstrating how metaphorical choices shape public perceptions of social issues. © 2026 The Author</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105037587674?origin=resultslist</bibo:uri>
+        <bibo:doi>10.1016/j.amper.2026.100269</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15776"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15776"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026</dcterms:date>
+                <bibo:volume>16</bibo:volume>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                       <dcterms:title>Ampersand</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15776">
+       <foaf:givenName>H.</foaf:givenName><foaf:surname>Zhang</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/54HTM5JX">
+        <res:resource rdf:resource="https://www.scopus.com/pages/publications/105008937350?origin=resultslist"/>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15308"/>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>va aqui?</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="https://www.scopus.com/pages/publications/105008937350?origin=resultslist">
+        <dcterms:title>Language in the age of AI technology: From human to non-human authenticity, from public governance to privatised assemblages</dcterms:title>
+        <dcterms:abstract>Large language models based on machine-learning technologies are reshaping linguistic contexts and understandings of language. We explore these reconfigurations by investigating discursive positionings of traditional institutional guardians of power in language in response to these changes. Focusing on the discourse of the Real Academia Española (RAE), we show how RAE’s social functions, ways of asserting authority, and the nature, function, and rightful ownership of RAE’s standard language have been reimagined. Crucially, RAE presents itself as a professional soft power that protects the rights of Spanish speakers. Drawing on tropes of authenticity and endangerment, it conceptualises language generated by machine-learning technologies as inauthentic and as destroying the authentic Spanish of human Spanish speakers. We argue that these discourses are indexical of a power struggle where the role of traditional language norming institutions is reshaped in the face of sociotechnical innovations that are in the hands of global commercial companies. © The Author(s), 2025.</dcterms:abstract>
+        <z:repository>Scopus</z:repository>
+        <bibo:uri>https://www.scopus.com/pages/publications/105008937350?origin=resultslist</bibo:uri>
+        <bibo:pages>523-543</bibo:pages>
+        <bibo:doi>10.1017/S004740452500017X</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15787"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15787"/>
+                <rdf:li rdf:nodeID="n15789"/>
+                <rdf:li rdf:nodeID="n15790"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15789"/>
+        <dcterms:creator rdf:nodeID="n15790"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025</dcterms:date>
+                <bibo:volume>55</bibo:volume>
+                <bibo:issue>3</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                       <dcterms:title>Language in Society</dcterms:title>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15787">
+       <foaf:givenName>I.</foaf:givenName><foaf:surname>Erdocia</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15789">
+       <foaf:givenName>B.</foaf:givenName><foaf:surname>Schneider</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15790">
+       <foaf:givenName>B.</foaf:givenName><foaf:surname>Migge</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/9SM55J4V">
+        <res:resource rdf:resource="info:doi/10.1108/JSTPM-10-2025-0493"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Adaptive leadership</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI governance</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15451"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Executive cognition</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Generative artificial intelligence</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Responsible innovation</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1108/JSTPM-10-2025-0493">
+        <dcterms:title>Executives' perspectives on the impact of generative AI in business: a qualitative study of strategic, ethical and organizational transformations</dcterms:title>
+        <dcterms:abstract>PurposeGenerative Artificial Intelligence (GenAI) is rapidly transforming business strategy, innovation processes and governance practices. While prior research has focused primarily on technological implementation and performance outcomes, limited attention has been paid to how senior executives interpret, frame and adapt to GenAI as a strategic and ethical phenomenon. This study aims to explore executives' sensemaking and adaptive responses to GenAI and to develop a conceptual model that captures this process.Design/methodology/approachThe study adopts a qualitative exploratory design based on semi-structured interviews with 15 senior executives from diverse industries in Greece. Data were analyzed using thematic analysis to identify recurring patterns in executives' perceptions, decision rationales and ethical considerations related to GenAI adoption and integration.FindingsThe analysis reveals four interrelated dimensions shaping executive adaptation: strategic integration and decision-making, business value and innovation, human-AI collaboration and workforce transformation and ethics, governance and adoption barriers. Cross-thematic synthesis indicates that executives perceive GenAI as a decision-support and innovation amplifier rather than an autonomous decision-maker. These findings inform an Emergent Integrative Model of Executive Adaptation to GenAI, conceptualized as a dynamic cycle comprising strategic sensemaking (Curate), operational experimentation (Create) and ethical consolidation (Consolidate).Research limitations/implicationsSeveral executives cited technical and resource limitations as obstacles to effective GenAI implementation. Challenges include legacy systems, lack of skilled artificial intelligence (AI) engineers and limited integration between AI platforms and enterprise software.Practical implicationsThis model advances understanding of executive cognition and adaptive intelligence in the AI era, positioning leadership as a process of continuous learning, sensemaking and ethical stewardship. Practically, the research offers a roadmap for organizations and policymakers for aligning GenAI-driven innovation with responsible governance and leadership development.Social implicationsBy highlighting the role of executive stewardship, the study underscores how ethical leadership in GenAI adoption influences public trust, workforce well-being and organizational legitimacy.Originality/valueExisting research on AI in business has predominantly focused on technological implementation, efficiency gains and economic outcomes. Studies emphasize measurable benefits such as productivity enhancement, improved decision-making speed and customer experience optimization. However, fewer studies explore how executive cognition and strategic reasoning shape the trajectory of AI adoption - particularly regarding GenAI technologies that introduce new forms of creative automation. The study advances leadership and sensemaking research by shifting the focus from GenAI adoption outcomes to executive cognition and ethical stewardship. It offers a novel integrative model that explains how strategy, innovation and governance co-evolve in the GenAI era.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001689629000001</dcterms:source>
+        <bibo:doi>10.1108/JSTPM-10-2025-0493</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15797"/>
+        <bibo:authorList>
+           <rdf:Seq><rdf:li rdf:nodeID="n15797"/></rdf:Seq>
+        </bibo:authorList>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2026 FEB 17</dcterms:date>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>JOURNAL OF SCIENCE AND TECHNOLOGY POLICY MANAGEMENT</dcterms:title>
+                        <bibo:issn>2053-4620</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15797">
+       <foaf:givenName>E</foaf:givenName><foaf:surname>Varouchas</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/MC9F5G4D">
+        <res:resource rdf:resource="info:doi/10.22550/2174-0909.4160"/>
+        <ctag:tagged rdf:nodeID="n15288"/>
+        <ctag:tagged rdf:nodeID="n15289"/>
+        <ctag:tagged rdf:nodeID="n15265"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>EDUCATION</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>FRAMEWORK</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>INTERVIEW</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15272"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>personalised learning</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Serbia</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>SERBIA</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Spain</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>university</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.22550/2174-0909.4160">
+        <dcterms:title>A full-time professor dedicated to you: ChatGPT from university students' perspective</dcterms:title>
+        <dcterms:abstract>Over the last decades, the emergence of new technologies has brought changes in all areas of social life, including the education sector. Among those, artificial intelligence (AI), after many years playing a secondary role, has recently positioned itself as one with the most capacity for disruption. The newest AI tools have the potential to meaningfully transform various education areas, particularly at the university level. This paper presents a comparative analysis of the opinions of media students from Spain and Serbia on the use of ChatGPT in the learning process. The aim of the work is to determine the similarities and differences in the opinions of students in relation to the following aspects: intention to use, benefits and challenges and potential for personalised learning. A qualitative research method, with structured written interview, was used on a sample of 40 students of the initial years of media studies from universities in both countries. The results indicate that there are similarities and differences in the opinions of media students about using ChatGPT for learning. The findings provide insight into the opinions of media students as key subjects in the learning process and can be a starting point for further research aimed at understanding the role of AI tools and their application in higher education.</dcterms:abstract>
+        <dcterms:source>WOS:001340563300005</dcterms:source>
+        <bibo:doi>10.22550/2174-0909.4160</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15809"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15809"/>
+                <rdf:li rdf:nodeID="n15811"/>
+                <rdf:li rdf:nodeID="n15812"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15811"/>
+        <dcterms:creator rdf:nodeID="n15812"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2024 SEP</dcterms:date>
+                <bibo:volume>82</bibo:volume>
+                <bibo:issue>289</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>REVISTA ESPANOLA DE PEDAGOGIA</dcterms:title>
+                        <bibo:issn>0034-9461</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15809">
+       <foaf:givenName>D</foaf:givenName><foaf:surname>Pavlovic</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15811">
+        <foaf:givenName>J</foaf:givenName>
+        <foaf:surname>Soler-Adillon</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15812">
+        <foaf:givenName>Z</foaf:givenName>
+        <foaf:surname>Stanisavljevic-Petrovic</foaf:surname>
+    </foaf:Person>
+    <z:UserItem rdf:about="http://zotero.org/users/13058507/items/PV79KHNJ">
+        <res:resource rdf:resource="info:doi/10.1108/MD-04-2024-0884"/>
+        <ctag:tagged rdf:nodeID="n15520"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>AI gender bias</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>EQUITY</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15507"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>GENDER STEREOTYPES</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Intersectional feminism</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15440"/>
+        <ctag:tagged>
+            <ctag:UserTag>
+               <ctag:label>Social opinion mining</ctag:label>
+            </ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>Societal biases</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+        <ctag:tagged rdf:nodeID="n15422"/>
+        <ctag:tagged>
+           <ctag:UserTag><ctag:label>WOMEN</ctag:label></ctag:UserTag>
+        </ctag:tagged>
+    </z:UserItem>
+    <bibo:AcademicArticle rdf:about="info:doi/10.1108/MD-04-2024-0884">
+        <dcterms:title>Female perspectives on algorithmic bias: implications for AI researchers and practitioners</dcterms:title>
+        <dcterms:abstract>PurposeThis article explores the use of natural language processing (NLP) techniques and machine learning (ML) models to discover underlying concepts of gender inequality applied to artificial intelligence (AI) technologies in female social media conversations. The first purpose is to characterize female users who use this platform to share content around this area. The second is to identify the most prominent themes among female users' digital production of gender inequality concepts, applied to AI technologies.Design/methodology/approachSocial opinion mining has been applied to historical Twitter data. Data were gathered using a combination of analytical methods such as word clouds, sentiment analyses and clustering. It examines 172,041 tweets worldwide over a limited period of 359 days.FindingsEmpirical data gathered from interactions of female users in digital dialogues highlight that the most prominent topics of interest are the future of AI technologies and the active role of women to guarantee gender balanced systems. Algorithmic bias impacts female user behaviours in response to injustice and inequality in algorithmic outcomes. They share topics of interest and lead constructive conversations with profiles affiliated with gender or race empowerment associations. Women challenged by stereotypes and prejudices are likely to fund entrepreneurial solutions to create opportunities for change.Research limitations/implicationsThis study does have its limitations, however. First, different keywords are likely to result in a different pool of related research. Moreover, due to the nature of our sample, the largest proportion of posts are from native English speakers, predominantly (88%) from the US, UK, Australia and Canada. This demographic concentration reflects specific social structures and practices that influence gender equity priorities within the sample. These cultural contexts, which often emphasize inclusivity and equity, play a significant role in shaping the discourse around gender issues. These cultural norms, preferences and practices are critical in understanding the individual behaviours, perspectives and priorities expressed in the posts; in other words, it is vital to consider cultural context and economic determinants in an analysis of gender equity discussions. The US, UK, Australia and Canada share a cultural and legal heritage, a common language, values, democracy and the rule of law. Bennett (2007) emphasizes the potential for enhanced cooperation in areas like technology, trade and security, suggesting that the anglosphere's cultural and institutional commonalities create a natural foundation for a cohesive, influential global network. These shared characteristics further influence the common approaches and perspectives on gender equity in public discourse. Yet findings from Western nations should not be assumed to apply easily to the contexts of other countries.Practical implicationsFrom a practical perspective, the results help us understand the role of female influencers and scrutinize public conversations. From a theoretical one, this research upholds the argument that feminist critical thought is indispensable in the development of balanced AI systems.Social implicationsThe results also help us understand the role of female influencers: ordinary individuals often challenged by gender and race discrimination. They request an intersectional, collaborative and pluralistic understanding of gender and race in AI. They act alone and endure the consequences of stigmatized products and services.
+AI curators should strongly consider advocating for responsible, impartial technologies, recognizing the indispensable role of women. This must consider all stakeholders, including representatives from industry, small and medium-sized enterprises (SMEs), civil society and academia.Originality/valueThis study aims to fill critical research gaps by addressing the lack of a socio-technical perspective on AI-based decision-making systems, the shortage of empirical studies in the field and the need for a critical analysis using feminist theories. The study offers valuable insights that can guide managerial decision-making for AI researchers and practitioners, providing a comprehensive understanding of the topic through a critical lens.</dcterms:abstract>
+        <dcterms:language>English</dcterms:language>
+        <dcterms:source>WOS:001391629200001</dcterms:source>
+        <bibo:pages>3042-3065</bibo:pages>
+        <bibo:doi>10.1108/MD-04-2024-0884</bibo:doi>
+        <dcterms:creator rdf:nodeID="n15826"/>
+        <bibo:authorList>
+            <rdf:Seq>
+                <rdf:li rdf:nodeID="n15826"/>
+                <rdf:li rdf:nodeID="n15828"/>
+                <rdf:li rdf:nodeID="n15829"/>
+            </rdf:Seq>
+        </bibo:authorList>
+        <dcterms:creator rdf:nodeID="n15828"/>
+        <dcterms:creator rdf:nodeID="n15829"/>
+        <dcterms:isPartOf>
+            <bibo:Issue>
+                <dcterms:date>2025 NOV 18</dcterms:date>
+                <bibo:volume>63</bibo:volume>
+                <bibo:issue>9</bibo:issue>
+                <dcterms:isPartOf>
+                    <bibo:Journal>
+                        <dcterms:title>MANAGEMENT DECISION</dcterms:title>
+                        <bibo:issn>0025-1747</bibo:issn>
+                    </bibo:Journal>
+                </dcterms:isPartOf>
+            </bibo:Issue>
+        </dcterms:isPartOf>
+    </bibo:AcademicArticle>
+    <foaf:Person rdf:nodeID="n15826">
+       <foaf:givenName>B</foaf:givenName><foaf:surname>Fraile-Rojas</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15828">
+        <foaf:givenName>C</foaf:givenName>
+        <foaf:surname>De-Pablos-Heredero</foaf:surname>
+    </foaf:Person>
+    <foaf:Person rdf:nodeID="n15829">
+        <foaf:givenName>M</foaf:givenName>
+        <foaf:surname>Mendez-Suarez</foaf:surname>
+    </foaf:Person>
+</rdf:RDF>
